@@ -128,7 +128,7 @@ def main():
         for r in res:
             w.writerow(r["ind"])
     with open(OUT / "site_scores.csv", "w", newline="") as fh:
-        keys = ["id", "F", "G", "W", "E", "C", "O", "Rres", "R", "kappa", "flags"]
+        keys = ["id", "F", "G", "W", "E", "C", "O", "Rres", "R", "flags"]
         w = csv.writer(fh)
         w.writerow(keys)
         for i in ids:
@@ -143,7 +143,7 @@ def main():
     for i in ids:
         s = by[i]["score"]
         L.append(f"{by[i]['site']['label']} & {f3(s['F'])} & {f3(s['G'])} & {f3(s['W'])} & {f3(s['E'])} & "
-                 f"{f3(s['C'])} & {f3(s['O'])} & {f3(s['R'])} & {('--' if s.get('kappa') is None else format(s['kappa'], '.2f'))} \\\\")
+                 f"{f3(s['C'])} & {f3(s['O'])} & {f3(s['R'])} \\\\")
     L.append("% tab:water")
     for i in ("sarpy", "tenaska", "kearney", "loudoun", "maricopa"):
         d = by[i]["ind"]

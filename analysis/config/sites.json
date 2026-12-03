@@ -25,10 +25,6 @@
         "contract_risk": 0.0,
         "completion_risk": 0.15,
         "source": "author-coded, rebuttal Table O"
-      },
-      "kappa": {
-        "value": 0.44,
-        "source": "author-coded (7/16)"
       }
     },
     {
@@ -55,10 +51,6 @@
         "contract_risk": "high",
         "completion_risk": 0.75,
         "source": "author-coded, rebuttal Table O"
-      },
-      "kappa": {
-        "value": 0.19,
-        "source": "author-coded (3/16)"
       }
     },
     {
@@ -83,10 +75,6 @@
       "O": {
         "score": 0.603,
         "source": "author-coded, rebuttal Table 3"
-      },
-      "kappa": {
-        "value": 0.31,
-        "source": "author-coded (5/16)"
       }
     },
     {
@@ -111,10 +99,6 @@
         "contract_risk": 0.2,
         "completion_risk": 0.45,
         "source": "author-coded, rebuttal Table O"
-      },
-      "kappa": {
-        "value": null,
-        "source": "not defined for a representative (county-median) campus; earlier author-coded values were 0.44 (Loudoun) and 0.67 (Maricopa)"
       }
     },
     {
@@ -139,10 +123,6 @@
         "contract_risk": 0.3,
         "completion_risk": 0.55,
         "source": "author-coded, rebuttal Table O"
-      },
-      "kappa": {
-        "value": null,
-        "source": "not defined for a representative (county-median) campus; earlier author-coded values were 0.44 (Loudoun) and 0.67 (Maricopa)"
       }
     }
   ]

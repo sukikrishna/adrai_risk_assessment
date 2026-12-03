@@ -223,7 +223,6 @@ class Model:
                 else:
                     subs = [v for k, v in c.items() if isinstance(v, (int, float))]
                     out[comp] = sum(subs) / len(subs) if subs else None
-            out["kappa"] = site_cfg.get("kappa", {}).get("value")
         ag = cfg["aggregation"]
         comps = {k: out.get(k) for k in ag["components"]}
         if all(v is not None for v in comps.values()):

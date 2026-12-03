@@ -15,7 +15,7 @@ Outputs, all in `analysis/output/`:
 | File | Contents |
 |---|---|
 | `site_indicators.csv` | Raw indicators for every site |
-| `site_scores.csv` | Component scores, R, κ and flags |
+| `site_scores.csv` | Component scores, R and flags |
 | `results.json` | Everything above, plus the p-sweep, Dirichlet weights, additive-water check, portfolio and grid-method variants |
 | `tables.tex` | LaTeX table rows for the paper |
 | `reconstruction.md` | Rebuttal numbers next to the recomputed ones |
@@ -87,7 +87,7 @@ The script runs two analyses:
 
 Add an entry to `config/sites.json`. The minimum is `id`, `label`, `state`, `county_fips`, `lat`, `lon`, plus either `mwh` or `mw` and `capacity_factor`.
 
-Optional fields are `direct_water_L` (otherwise the default WUE of 0.36 L/kWh from LBNL 2024 is used), `F`, `O`, `kappa` and `sponsor`. Each value should carry a `*_source` field.
+Optional fields are `direct_water_L` (otherwise the default WUE of 0.36 L/kWh from LBNL 2024 is used), `F`, `O` and `sponsor`. Each value should carry a `*_source` field.
 
 ## Tuning
 
@@ -113,4 +113,4 @@ All of these are marked ASSUMPTION in `adrai/factors.py`.
 - **BA → AVERT region map.** Compiled by the authors; verify it against the current AVERT region definitions.
 - **Simple-cycle turbines and engines.** Treated as using no cooling water.
 - **Oil and other fossil steam units.** These use the natural-gas steam factors.
-- **F, O and κ.** These are author-coded inputs, not computed from data. κ for Maricopa (0.67) is not a multiple of 1/16.
+- **F and O.** These are author-coded inputs, not computed from data.
