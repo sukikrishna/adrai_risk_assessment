@@ -56,6 +56,8 @@ CHOICES = {
     "unverified tariff score": [("1.0", lambda m, s: None), ("0.75", lambda m, s: m["community"]["tariff_rubric"].update(not_tracked=0.75))],
     "power-mean p": [("2", lambda m, s: None), ("1", lambda m, s: m["aggregation"].update(p=1.0)), ("4", lambda m, s: m["aggregation"].update(p=4.0))],
     "Sarpy location": [("campus (basin 742941)", lambda m, s: None), ("north Sarpy (basin 742951)", lambda m, s: site(s, "sarpy").update(lat=41.15, lon=-96.04))],
+    "Tenaska location": [("NE Gage Co.", lambda m, s: None),
+                         ("Otoe Co. internal point", lambda m, s: site(s, "tenaska").update(county_fips="31131", lat=40.637992, lon=-96.131027))],
     "Tenaska size": [("1,000 MW", lambda m, s: None), ("3,000 MW", lambda m, s: site(s, "tenaska").update(mw=3000))],
     "capacity factor (proposed)": [("0.6", lambda m, s: None),
                                    ("0.8", lambda m, s: [site(s, i).update(capacity_factor=0.8) for i in ("tenaska", "kearney")])],

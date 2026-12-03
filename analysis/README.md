@@ -72,6 +72,7 @@ The script runs two analyses:
    - tariff score
    - p
    - Sarpy location
+   - Tenaska location (Gage or Otoe County)
    - Tenaska size
    - capacity factor
 2. **Joint.** Random combinations of all those choices, plus Dirichlet(1) component weights and ±0.10 perturbations of the author-coded F and O. The output reports rank frequencies, pairwise orderings, R intervals and flag frequencies.

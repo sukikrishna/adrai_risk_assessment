@@ -34,7 +34,7 @@
       "county_fips": "31067",
       "lat": 40.4,
       "lon": -96.47,
-      "location_source": "Exact parcel not public; eastern Gage County, consistent with reporting on the proposed project and the Gage County moratorium",
+      "location_source": "Site not disclosed. Tenaska has optioned land in several southeastern Nebraska counties, including at least 1,000 acres in Gage County, where it described a possible gas plant and industrial park that could house a data center in northeast Gage County (Flatwater Free Press, 13 Mar 2026). Point placed in northeast Gage County; robustness.py also tests an Otoe County placement.",
       "mw": 1000,
       "mw_source": "Flatwater Free Press, 13 Mar 2026: project requires 1,000-3,000 MW (low end used)",
       "capacity_factor": 0.6,

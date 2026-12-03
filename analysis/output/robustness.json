@@ -668,6 +668,49 @@
       }
     },
     {
+      "choice": "Tenaska location",
+      "option": "Otoe Co. internal point",
+      "R": {
+        "sarpy": 0.5213986735860946,
+        "tenaska": 0.7379666436919097,
+        "kearney": 0.6293936900279516,
+        "loudoun": 0.41441949611211115,
+        "maricopa": 0.5424727441365776
+      },
+      "rank": {
+        "tenaska": 1,
+        "kearney": 2,
+        "maricopa": 3,
+        "sarpy": 4,
+        "loudoun": 5
+      },
+      "flags": {
+        "sarpy": [],
+        "tenaska": [],
+        "kearney": [
+          "host-basin water stress"
+        ],
+        "loudoun": [],
+        "maricopa": [
+          "host-basin water stress"
+        ]
+      },
+      "W": {
+        "sarpy": 0.23427331887201736,
+        "tenaska": 0.22415039768618944,
+        "kearney": 0.2472885032537961,
+        "loudoun": 0.40708604483007954,
+        "maricopa": 0.9790310918293564
+      },
+      "E": {
+        "sarpy": 0.7101370851370852,
+        "tenaska": 0.7418831168831168,
+        "kearney": 0.6572871572871573,
+        "loudoun": 0.650974025974026,
+        "maricopa": 0.7747113997113997
+      }
+    },
+    {
       "choice": "Tenaska size",
       "option": "3,000 MW",
       "R": {
@@ -756,91 +799,91 @@
   ],
   "joint": {
     "draws": 2000,
-    "distinct_data_configs": 1545,
+    "distinct_data_configs": 1774,
     "rank_freq": {
       "sarpy": [
         0.0,
-        0.009,
-        0.3585,
-        0.5,
-        0.1325
+        0.01,
+        0.374,
+        0.4875,
+        0.1285
       ],
       "tenaska": [
-        0.905,
-        0.0945,
-        0.0005,
+        0.886,
+        0.1115,
+        0.0025,
         0.0,
         0.0
       ],
       "kearney": [
-        0.001,
-        0.7,
-        0.2805,
-        0.018,
-        0.0005
+        0.0,
+        0.6965,
+        0.281,
+        0.0205,
+        0.002
       ],
       "loudoun": [
         0.0,
-        0.0005,
-        0.013,
-        0.152,
-        0.8345
+        0.0035,
+        0.0125,
+        0.149,
+        0.835
       ],
       "maricopa": [
-        0.094,
-        0.196,
-        0.3475,
+        0.114,
+        0.1785,
         0.33,
-        0.0325
+        0.343,
+        0.0345
       ]
     },
     "pairwise": {
       "sarpy>tenaska": 0.0,
-      "sarpy>kearney": 0.0175,
-      "sarpy>loudoun": 0.8655,
-      "sarpy>maricopa": 0.361,
+      "sarpy>kearney": 0.0195,
+      "sarpy>loudoun": 0.8705,
+      "sarpy>maricopa": 0.3755,
       "tenaska>sarpy": 1.0,
-      "tenaska>kearney": 0.999,
-      "tenaska>loudoun": 0.9995,
-      "tenaska>maricopa": 0.906,
-      "kearney>sarpy": 0.9825,
-      "kearney>tenaska": 0.001,
-      "kearney>loudoun": 0.99,
-      "kearney>maricopa": 0.7095,
-      "loudoun>sarpy": 0.1345,
-      "loudoun>tenaska": 0.0005,
-      "loudoun>kearney": 0.01,
-      "loudoun>maricopa": 0.0345,
-      "maricopa>sarpy": 0.639,
-      "maricopa>tenaska": 0.094,
-      "maricopa>kearney": 0.2905,
-      "maricopa>loudoun": 0.9655
+      "tenaska>kearney": 1.0,
+      "tenaska>loudoun": 0.9975,
+      "tenaska>maricopa": 0.886,
+      "kearney>sarpy": 0.9805,
+      "kearney>tenaska": 0.0,
+      "kearney>loudoun": 0.985,
+      "kearney>maricopa": 0.7065,
+      "loudoun>sarpy": 0.1295,
+      "loudoun>tenaska": 0.0025,
+      "loudoun>kearney": 0.015,
+      "loudoun>maricopa": 0.0375,
+      "maricopa>sarpy": 0.6245,
+      "maricopa>tenaska": 0.114,
+      "maricopa>kearney": 0.2935,
+      "maricopa>loudoun": 0.9625
     },
     "R_quantiles": {
       "sarpy": {
-        "p05": 0.3425504936471092,
-        "median": 0.48214446698546864,
-        "p95": 0.6036817441158464
+        "p05": 0.34722198119399666,
+        "median": 0.48462955719333,
+        "p95": 0.6050046103467254
       },
       "tenaska": {
-        "p05": 0.6222138686382364,
-        "median": 0.7477941680113258,
-        "p95": 0.8517836329594374
+        "p05": 0.6002073779181842,
+        "median": 0.7325202338898618,
+        "p95": 0.8420821004960032
       },
       "kearney": {
-        "p05": 0.4866126804765724,
-        "median": 0.603886101862078,
-        "p95": 0.6758547680480884
+        "p05": 0.4858479931702332,
+        "median": 0.6028461387789494,
+        "p95": 0.6780934431642217
       },
       "loudoun": {
-        "p05": 0.32041517149738813,
-        "median": 0.39603468544643095,
-        "p95": 0.4805199437402377
+        "p05": 0.32201581038894694,
+        "median": 0.3980931831411312,
+        "p95": 0.4858116201196144
       },
       "maricopa": {
-        "p05": 0.4153656168623587,
-        "median": 0.5144273302303407,
-        "p95": 0.7177255379934875
+        "p05": 0.41435558757859314,
+        "median": 0.515604148480064,
+        "p95": 0.7341430845939245
       }
     },
     "flag_freq": {
