@@ -107,7 +107,7 @@ def main():
     }.items():
         st = grid.grid_stats(**kw)
         variants[name] = {}
-        for i in ("sarpy", "loudoun", "maricopa"):
+        for i in ("sarpy", "henrico", "mesa"):
             u = grid.unit_for_county(by[i]["ind"]["fips"], kw["unit"])
             variants[name][i] = {"unit": u, "omega_grid": st[u]["omega_grid_L_per_MWh"], "S_gen": st[u]["S_gen"]}
 
@@ -145,7 +145,7 @@ def main():
         L.append(f"{by[i]['site']['label']} & {f3(s['F'])} & {f3(s['G'])} & {f3(s['W'])} & {f3(s['E'])} & "
                  f"{f3(s['C'])} & {f3(s['O'])} & {f3(s['R'])} \\\\")
     L.append("% tab:water")
-    for i in ("sarpy", "tenaska", "kearney", "loudoun", "maricopa"):
+    for i in ("sarpy", "tenaska", "kearney", "henrico", "mesa"):
         d = by[i]["ind"]
         L.append(f"{by[i]['site']['label']} & {d['S_basin']:.3f} & {fmt_int(d['omega_grid'])} & {d['S_gen']:.3f} \\\\")
     L.append("% tab:pmean")
@@ -165,12 +165,12 @@ def main():
     R = ["# Reconstruction of the rebuttal numbers\n",
          f"Reference set: {len(m.omega)} facilities (facility sheet, de-duplicated on name+county+state, positive energy estimate, county resolved).\n",
          "## Grid water variables under alternative methods\n",
-         "| Method | Sarpy ω (L/MWh) | Sarpy S_gen | Loudoun ω | Loudoun S_gen | Maricopa ω | Maricopa S_gen |",
+         "| Method | MROW ω (L/MWh) | MROW S_gen | SRVC ω | SRVC S_gen | AZNM ω | AZNM S_gen |",
          "|---|---|---|---|---|---|---|",
          "| **Rebuttal (reported)** | 1,241 | .308 | 1,648 | .349 | 1,133 | .898 |"]
     for name, v in variants.items():
-        R.append(f"| {name} | {v['sarpy']['omega_grid']:,.0f} | {v['sarpy']['S_gen']:.3f} | {v['loudoun']['omega_grid']:,.0f} | "
-                 f"{v['loudoun']['S_gen']:.3f} | {v['maricopa']['omega_grid']:,.0f} | {v['maricopa']['S_gen']:.3f} |")
+        R.append(f"| {name} | {v['sarpy']['omega_grid']:,.0f} | {v['sarpy']['S_gen']:.3f} | {v['henrico']['omega_grid']:,.0f} | "
+                 f"{v['henrico']['S_gen']:.3f} | {v['mesa']['omega_grid']:,.0f} | {v['mesa']['S_gen']:.3f} |")
     R.append("\n## Component scores: rebuttal vs recomputed\n")
     R.append("| Site | " + " | ".join(f"{k} (reb → new)" for k in ("S_basin", "G", "W", "E", "C", "R")) + " |")
     R.append("|---|" + "---|" * 6)

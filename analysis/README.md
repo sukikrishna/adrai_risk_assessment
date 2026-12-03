@@ -27,8 +27,9 @@ Outputs, all in `analysis/output/`:
 | **G** hazard | Mean percentile of 13 NRI annualized loss ratios (building value): CWAV, ERQK, HAIL, HWAV, HRCN, ISTM, IFLD, LNDS, LTNG, SWND, TRND, WFIR, WNTW | FEMA NRI v1.20, county | percentile in Ω |
 | **W** water | Percentile of `β1·WUE·S_basin + β2·ω_grid·S_gen` (stress-weighted L per MWh) | Aqueduct 4.0 `bws_raw` (cap 1) at the site's HydroBASINS lev-6 basin; ω_grid and S_gen from `grid.py` | percentile in Ω |
 | **E** electricity | Mean percentile of (facility MWh / grid-unit net generation) and (all Ω data-center MWh in the unit / unit net generation) | eGRID2023 SRL23/BA23 | percentile in Ω |
-| **C** community | Mean of: cost-allocation rubric (EEI large-load tariff: approved .25 / pending .5 / not tracked 1.0); percentile of NRI SOVI score; percentile of health damages = MWh × EPA benefits-per-kWh (low) | EEI July 2026; NRI; EPA BPK 3rd ed. by AVERT region | mixed |
-| **F**, **O** | Author-coded rubric scores (sub-indicators recorded in `sites.json`) | filings, dockets, news | absolute |
+| **C** community | Mean of: cost-allocation rubric (EEI large-load tariff approved .25; EEI pending, or a state statute enabling public-power cost allocation such as Nebraska's LB1010, .5; neither 1.0); percentile of NRI SOVI score; percentile of health damages = MWh × EPA benefits-per-kWh (low) | EEI July 2026; NRI; EPA BPK 3rd ed. by AVERT region | mixed |
+| **F** opacity | Mean of intermediation (0 / 0.5 / 1) and disclosure deficit (share of 7 fields not in operator disclosures or government records) | operator reports, permits, hearings | absolute |
+| **O** mismatch | Mean of contract coverage (0 / 0.5 / 1), counterparty strength (investment-grade rating 0, else 1) and completion risk (0 if operating; else share of: no land-use approval, no secured power, county moratorium) | fact sheets, ratings, permits, moratorium reports | absolute |
 | **R_res** | λ_W·W + λ_E·E | | |
 | **R** | Weighted power mean of F, G, R_res, C, O (default p = 2, equal weights) | | |
 
@@ -69,13 +70,14 @@ The script runs two analyses:
    - health estimate
    - WUE
    - λ
-   - tariff score
+   - Nebraska cost-allocation score (LB1010 statute .5 or unverified 1.0)
+   - Mesa energy use (floor-area estimate or Meta's commissioning-year figure)
    - p
    - Sarpy location
    - Tenaska location (Gage or Otoe County)
    - Tenaska size
    - capacity factor
-2. **Joint.** Random combinations of all those choices, plus Dirichlet(1) component weights and ±0.10 perturbations of the author-coded F and O. The output reports rank frequencies, pairwise orderings, R intervals and flag frequencies.
+2. **Joint.** Random combinations of all those choices, plus Dirichlet(1) component weights and ±0.10 perturbations of the coded F and O. The output reports rank frequencies, pairwise orderings, R intervals and flag frequencies.
 
 ## Data licensing
 
@@ -88,7 +90,7 @@ The script runs two analyses:
 
 Add an entry to `config/sites.json`. The minimum is `id`, `label`, `state`, `county_fips`, `lat`, `lon`, plus either `mwh` or `mw` and `capacity_factor`.
 
-Optional fields are `direct_water_L` (otherwise the default WUE of 0.36 L/kWh from LBNL 2024 is used), `F`, `O` and `sponsor`. Each value should carry a `*_source` field.
+Optional fields are `direct_water_L` (otherwise the default WUE of 0.36 L/kWh from LBNL 2024 is used), `F` (`intermediation`, `disclosure_deficit`), `O` (`contract`, `counterparty`, `completion`) and `sponsor`. The coding rules are in the `_doc_F` and `_doc_O` fields of `sites.json`; record the evidence for each field and its source.
 
 ## Tuning
 
@@ -114,4 +116,4 @@ All of these are marked ASSUMPTION in `adrai/factors.py`.
 - **BA → AVERT region map.** Compiled by the authors; verify it against the current AVERT region definitions.
 - **Simple-cycle turbines and engines.** Treated as using no cooling water.
 - **Oil and other fossil steam units.** These use the natural-gas steam factors.
-- **F and O.** These are author-coded inputs, not computed from data.
+- **F and O.** Coded by the authors from each site's public documents under the fixed rules in `sites.json`, with evidence and sources recorded per field. Asset adaptability is omitted from O for lack of a public measure.

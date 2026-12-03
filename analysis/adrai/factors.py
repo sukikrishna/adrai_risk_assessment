@@ -112,7 +112,16 @@ EEI_APPROVED = {"AL", "CA", "CO", "FL", "GA", "ID", "IL", "IN", "IA", "KS", "KY"
 EEI_PENDING = {"AZ", "DE", "MT", "NM", "NC", "OK"}
 
 
+# States outside the EEI (investor-owned utility) tracker whose legislature has enacted a statewide
+# large-load cost-allocation framework for public power. NE: LB1010 (approved 14 Apr 2026) requires
+# public power suppliers to set interconnection standards with financial-commitment requirements for
+# loads > 20 MW and authorizes them to require data centers to pay the full cost of service.
+STATE_STATUTE = {"NE"}
+
+
 def tariff_status(state: str) -> str:
+    if state in STATE_STATUTE:
+        return "statute"
     if state in EEI_APPROVED:
         return "approved"
     if state in EEI_PENDING:

@@ -1,23 +1,23 @@
 {
   "base": {
     "sarpy": {
-      "R": 0.5213986735860946,
-      "rank": 4
+      "R": 0.4597061444795678,
+      "rank": 5
     },
     "tenaska": {
-      "R": 0.7775718231745964,
+      "R": 0.6505610897633763,
       "rank": 1
     },
     "kearney": {
-      "R": 0.6293936900279516,
+      "R": 0.5811505713437436,
       "rank": 2
     },
-    "loudoun": {
-      "R": 0.41441949611211115,
-      "rank": 5
+    "henrico": {
+      "R": 0.47330726808536805,
+      "rank": 4
     },
-    "maricopa": {
-      "R": 0.5424727441365776,
+    "mesa": {
+      "R": 0.550623970377082,
       "rank": 3
     }
   },
@@ -26,18 +26,18 @@
       "choice": "reference set",
       "option": "all non-cancelled statuses",
       "R": {
-        "sarpy": 0.4892877263819822,
-        "tenaska": 0.7566114440989735,
-        "kearney": 0.6015749416346978,
-        "loudoun": 0.3991887432148759,
-        "maricopa": 0.4950271818790735
+        "sarpy": 0.4265905154729237,
+        "tenaska": 0.6265143764439014,
+        "kearney": 0.5544294159602218,
+        "henrico": 0.4440720547338346,
+        "mesa": 0.49347528688320236
       },
       "rank": {
         "tenaska": 1,
         "kearney": 2,
-        "maricopa": 3,
-        "sarpy": 4,
-        "loudoun": 5
+        "mesa": 3,
+        "henrico": 4,
+        "sarpy": 5
       },
       "flags": {
         "sarpy": [],
@@ -45,8 +45,10 @@
         "kearney": [
           "host-basin water stress"
         ],
-        "loudoun": [],
-        "maricopa": [
+        "henrico": [
+          "host-basin water stress"
+        ],
+        "mesa": [
           "host-basin water stress"
         ]
       },
@@ -54,33 +56,33 @@
         "sarpy": 0.2179809141135108,
         "tenaska": 0.4861878453038674,
         "kearney": 0.23204419889502761,
-        "loudoun": 0.3751883475640382,
-        "maricopa": 0.9821697639377197
+        "henrico": 0.5128076343545956,
+        "mesa": 0.9821697639377197
       },
       "E": {
         "sarpy": 0.5077694235588972,
         "tenaska": 0.5838345864661654,
         "kearney": 0.4390977443609022,
-        "loudoun": 0.6483709273182957,
-        "maricopa": 0.5067669172932331
+        "henrico": 0.7629072681704261,
+        "mesa": 0.6889724310776942
       }
     },
     {
       "choice": "reference set",
       "option": "county centroids only",
       "R": {
-        "sarpy": 0.520790350073788,
-        "tenaska": 0.7769575767178287,
-        "kearney": 0.6286550315067634,
-        "loudoun": 0.4137934172496676,
-        "maricopa": 0.5424068129123147
+        "sarpy": 0.45901606854761534,
+        "tenaska": 0.6498267979533365,
+        "kearney": 0.5803505131943351,
+        "henrico": 0.4726482271695282,
+        "mesa": 0.5505527609914156
       },
       "rank": {
         "tenaska": 1,
         "kearney": 2,
-        "maricopa": 3,
-        "sarpy": 4,
-        "loudoun": 5
+        "mesa": 3,
+        "henrico": 4,
+        "sarpy": 5
       },
       "flags": {
         "sarpy": [],
@@ -88,8 +90,10 @@
         "kearney": [
           "host-basin water stress"
         ],
-        "loudoun": [],
-        "maricopa": [
+        "henrico": [
+          "host-basin water stress"
+        ],
+        "mesa": [
           "host-basin water stress"
         ]
       },
@@ -97,33 +101,33 @@
         "sarpy": 0.22753623188405797,
         "tenaska": 0.518840579710145,
         "kearney": 0.23695652173913043,
-        "loudoun": 0.40217391304347827,
-        "maricopa": 0.9786231884057971
+        "henrico": 0.5413043478260869,
+        "mesa": 0.9786231884057971
       },
       "E": {
         "sarpy": 0.7101370851370852,
         "tenaska": 0.7418831168831168,
         "kearney": 0.6572871572871573,
-        "loudoun": 0.650974025974026,
-        "maricopa": 0.7747113997113997
+        "henrico": 0.8086219336219336,
+        "mesa": 0.9435425685425686
       }
     },
     {
       "choice": "reference set",
       "option": "older 2,245-row export",
       "R": {
-        "sarpy": 0.5067522878474784,
-        "tenaska": 0.7735491983288578,
-        "kearney": 0.6136425306213024,
-        "loudoun": 0.40478858797925954,
-        "maricopa": 0.4928612820502415
+        "sarpy": 0.44433534959110027,
+        "tenaska": 0.6451698737997037,
+        "kearney": 0.565802173945685,
+        "henrico": 0.45793505270570556,
+        "mesa": 0.4854785090662999
       },
       "rank": {
         "tenaska": 1,
         "kearney": 2,
-        "sarpy": 3,
-        "maricopa": 4,
-        "loudoun": 5
+        "mesa": 3,
+        "henrico": 4,
+        "sarpy": 5
       },
       "flags": {
         "sarpy": [],
@@ -131,8 +135,10 @@
         "kearney": [
           "host-basin water stress"
         ],
-        "loudoun": [],
-        "maricopa": [
+        "henrico": [
+          "host-basin water stress"
+        ],
+        "mesa": [
           "host-basin water stress"
         ]
       },
@@ -140,33 +146,33 @@
         "sarpy": 0.19668737060041408,
         "tenaska": 0.4989648033126294,
         "kearney": 0.20634920634920634,
-        "loudoun": 0.3754313319530711,
-        "maricopa": 0.9851621808143547
+        "henrico": 0.5279503105590062,
+        "mesa": 0.9851621808143547
       },
       "E": {
         "sarpy": 0.6270632737276479,
         "tenaska": 0.6913686382393397,
         "kearney": 0.5689477303988996,
-        "loudoun": 0.6519944979367263,
-        "maricopa": 0.4511691884456671
+        "henrico": 0.7757909215955983,
+        "mesa": 0.5990371389270976
       }
     },
     {
       "choice": "grid unit",
       "option": "balancing authority",
       "R": {
-        "sarpy": 0.49954474156224893,
-        "tenaska": 0.7565121322048907,
-        "kearney": 0.6117539245575518,
-        "loudoun": 0.39157222985994683,
-        "maricopa": 0.5598819565909889
+        "sarpy": 0.43476213183466716,
+        "tenaska": 0.6252378727270413,
+        "kearney": 0.5619986065264978,
+        "henrico": 0.44811309309146186,
+        "mesa": 0.5521004238937067
       },
       "rank": {
         "tenaska": 1,
         "kearney": 2,
-        "maricopa": 3,
-        "sarpy": 4,
-        "loudoun": 5
+        "mesa": 3,
+        "henrico": 4,
+        "sarpy": 5
       },
       "flags": {
         "sarpy": [],
@@ -174,8 +180,10 @@
         "kearney": [
           "host-basin water stress"
         ],
-        "loudoun": [],
-        "maricopa": [
+        "henrico": [
+          "host-basin water stress"
+        ],
+        "mesa": [
           "host-basin water stress"
         ]
       },
@@ -183,33 +191,33 @@
         "sarpy": 0.20637219406227372,
         "tenaska": 0.4851556842867487,
         "kearney": 0.21433743664011587,
-        "loudoun": 0.35372918175235335,
-        "maricopa": 0.9797248370745837
+        "henrico": 0.5112237509051412,
+        "mesa": 0.9797248370745837
       },
       "E": {
         "sarpy": 0.4612193362193362,
         "tenaska": 0.4958513708513708,
         "kearney": 0.4024170274170274,
-        "loudoun": 0.512987012987013,
-        "maricopa": 0.8802308802308803
+        "henrico": 0.6594516594516595,
+        "mesa": 0.9512987012987013
       }
     },
     {
       "choice": "cooling data",
       "option": "all-tower assumption",
       "R": {
-        "sarpy": 0.5172941887144767,
-        "tenaska": 0.7625309496357897,
-        "kearney": 0.6263434513567918,
-        "loudoun": 0.4308018319006113,
-        "maricopa": 0.5422390325794758
+        "sarpy": 0.4550455363287273,
+        "tenaska": 0.6325071070521698,
+        "kearney": 0.5778457307826166,
+        "henrico": 0.49473449930840374,
+        "mesa": 0.5503715398407532
       },
       "rank": {
         "tenaska": 1,
         "kearney": 2,
-        "maricopa": 3,
-        "sarpy": 4,
-        "loudoun": 5
+        "mesa": 3,
+        "henrico": 4,
+        "sarpy": 5
       },
       "flags": {
         "sarpy": [],
@@ -217,8 +225,10 @@
         "kearney": [
           "host-basin water stress"
         ],
-        "loudoun": [],
-        "maricopa": [
+        "henrico": [
+          "host-basin water stress"
+        ],
+        "mesa": [
           "host-basin water stress"
         ]
       },
@@ -226,33 +236,33 @@
         "sarpy": 0.18799710773680406,
         "tenaska": 0.32827187274041936,
         "kearney": 0.2039045553145336,
-        "loudoun": 0.5307302964569776,
-        "maricopa": 0.9775849602313811
+        "henrico": 0.6912509038322487,
+        "mesa": 0.9775849602313811
       },
       "E": {
         "sarpy": 0.7101370851370852,
         "tenaska": 0.7418831168831168,
         "kearney": 0.6572871572871573,
-        "loudoun": 0.650974025974026,
-        "maricopa": 0.7747113997113997
+        "henrico": 0.8086219336219336,
+        "mesa": 0.9435425685425686
       }
     },
     {
       "choice": "hydropower",
       "option": "included",
       "R": {
-        "sarpy": 0.5158001073387195,
-        "tenaska": 0.7574699457765551,
-        "kearney": 0.624966445977457,
-        "loudoun": 0.4087795418638872,
-        "maricopa": 0.5393254516416685
+        "sarpy": 0.4533463501403369,
+        "tenaska": 0.6263964480054012,
+        "kearney": 0.5763528677154752,
+        "henrico": 0.4692971300985377,
+        "mesa": 0.5472224557640916
       },
       "rank": {
         "tenaska": 1,
         "kearney": 2,
-        "maricopa": 3,
-        "sarpy": 4,
-        "loudoun": 5
+        "mesa": 3,
+        "henrico": 4,
+        "sarpy": 5
       },
       "flags": {
         "sarpy": [],
@@ -260,8 +270,10 @@
         "kearney": [
           "host-basin water stress"
         ],
-        "loudoun": [],
-        "maricopa": [
+        "henrico": [
+          "host-basin water stress"
+        ],
+        "mesa": [
           "host-basin water stress"
         ]
       },
@@ -269,33 +281,33 @@
         "sarpy": 0.17064352856109907,
         "tenaska": 0.25379609544468545,
         "kearney": 0.1836587129428778,
-        "loudoun": 0.36225596529284165,
-        "maricopa": 0.9595083152566883
+        "henrico": 0.5177151120751988,
+        "mesa": 0.9595083152566883
       },
       "E": {
         "sarpy": 0.7101370851370852,
         "tenaska": 0.7418831168831168,
         "kearney": 0.6572871572871573,
-        "loudoun": 0.650974025974026,
-        "maricopa": 0.7747113997113997
+        "henrico": 0.8086219336219336,
+        "mesa": 0.9435425685425686
       }
     },
     {
       "choice": "hazard set",
       "option": "17 hazards (+avalanche, coastal flood, tsunami, volcano)",
       "R": {
-        "sarpy": 0.5043576398049503,
-        "tenaska": 0.7668960427772759,
-        "kearney": 0.6135800894669705,
-        "loudoun": 0.4079563883329214,
-        "maricopa": 0.5466199191351484
+        "sarpy": 0.44028376223130294,
+        "tenaska": 0.6377627550637394,
+        "kearney": 0.5639859002816063,
+        "henrico": 0.4741432995832011,
+        "mesa": 0.5547102077824683
       },
       "rank": {
         "tenaska": 1,
         "kearney": 2,
-        "maricopa": 3,
-        "sarpy": 4,
-        "loudoun": 5
+        "mesa": 3,
+        "henrico": 4,
+        "sarpy": 5
       },
       "flags": {
         "sarpy": [],
@@ -303,8 +315,10 @@
         "kearney": [
           "host-basin water stress"
         ],
-        "loudoun": [],
-        "maricopa": [
+        "henrico": [
+          "host-basin water stress"
+        ],
+        "mesa": [
           "host-basin water stress"
         ]
       },
@@ -312,33 +326,33 @@
         "sarpy": 0.23427331887201736,
         "tenaska": 0.5263919016630514,
         "kearney": 0.2472885032537961,
-        "loudoun": 0.40708604483007954,
-        "maricopa": 0.9790310918293564
+        "henrico": 0.5459146782357195,
+        "mesa": 0.9790310918293564
       },
       "E": {
         "sarpy": 0.7101370851370852,
         "tenaska": 0.7418831168831168,
         "kearney": 0.6572871572871573,
-        "loudoun": 0.650974025974026,
-        "maricopa": 0.7747113997113997
+        "henrico": 0.8086219336219336,
+        "mesa": 0.9435425685425686
       }
     },
     {
       "choice": "health estimate",
       "option": "EPA BPK high",
       "R": {
-        "sarpy": 0.521015104047912,
-        "tenaska": 0.7776233264204384,
-        "kearney": 0.6287394721489962,
-        "loudoun": 0.4148856828306498,
-        "maricopa": 0.5414014290111371
+        "sarpy": 0.45937584901226614,
+        "tenaska": 0.6506103166922896,
+        "kearney": 0.5806216301513883,
+        "henrico": 0.47342585796010034,
+        "mesa": 0.54601013878303
       },
       "rank": {
         "tenaska": 1,
         "kearney": 2,
-        "maricopa": 3,
-        "sarpy": 4,
-        "loudoun": 5
+        "mesa": 3,
+        "henrico": 4,
+        "sarpy": 5
       },
       "flags": {
         "sarpy": [],
@@ -346,8 +360,10 @@
         "kearney": [
           "host-basin water stress"
         ],
-        "loudoun": [],
-        "maricopa": [
+        "henrico": [
+          "host-basin water stress"
+        ],
+        "mesa": [
           "host-basin water stress"
         ]
       },
@@ -355,33 +371,33 @@
         "sarpy": 0.23427331887201736,
         "tenaska": 0.5263919016630514,
         "kearney": 0.2472885032537961,
-        "loudoun": 0.40708604483007954,
-        "maricopa": 0.9790310918293564
+        "henrico": 0.5459146782357195,
+        "mesa": 0.9790310918293564
       },
       "E": {
         "sarpy": 0.7101370851370852,
         "tenaska": 0.7418831168831168,
         "kearney": 0.6572871572871573,
-        "loudoun": 0.650974025974026,
-        "maricopa": 0.7747113997113997
+        "henrico": 0.8086219336219336,
+        "mesa": 0.9435425685425686
       }
     },
     {
       "choice": "default WUE",
       "option": "0.48 L/kWh",
       "R": {
-        "sarpy": 0.520162050858077,
-        "tenaska": 0.7784596273418304,
-        "kearney": 0.6280043719082496,
-        "loudoun": 0.4116696548121226,
-        "maricopa": 0.5424727441365776
+        "sarpy": 0.45830308924096413,
+        "tenaska": 0.6516219630431646,
+        "kearney": 0.5796456336953065,
+        "henrico": 0.46960381203339197,
+        "mesa": 0.550623970377082
       },
       "rank": {
         "tenaska": 1,
         "kearney": 2,
-        "maricopa": 3,
-        "sarpy": 4,
-        "loudoun": 5
+        "mesa": 3,
+        "henrico": 4,
+        "sarpy": 5
       },
       "flags": {
         "sarpy": [],
@@ -389,8 +405,10 @@
         "kearney": [
           "host-basin water stress"
         ],
-        "loudoun": [],
-        "maricopa": [
+        "henrico": [
+          "host-basin water stress"
+        ],
+        "mesa": [
           "host-basin water stress"
         ]
       },
@@ -398,33 +416,33 @@
         "sarpy": 0.2205350686912509,
         "tenaska": 0.5372378886478669,
         "kearney": 0.227765726681128,
-        "loudoun": 0.3853940708604483,
-        "maricopa": 0.9790310918293564
+        "henrico": 0.519884309472162,
+        "mesa": 0.9790310918293564
       },
       "E": {
         "sarpy": 0.7101370851370852,
         "tenaska": 0.7418831168831168,
         "kearney": 0.6572871572871573,
-        "loudoun": 0.650974025974026,
-        "maricopa": 0.7747113997113997
+        "henrico": 0.8086219336219336,
+        "mesa": 0.9435425685425686
       }
     },
     {
       "choice": "lambda (W,E)",
       "option": "(.75,.25)",
       "R": {
-        "sarpy": 0.502211729532778,
-        "tenaska": 0.7691120137821541,
-        "kearney": 0.6161930810113088,
-        "loudoun": 0.3994804486702388,
-        "maricopa": 0.559209009346861
+        "sarpy": 0.43782391864222614,
+        "tenaska": 0.6404257030000329,
+        "kearney": 0.5668275598560534,
+        "henrico": 0.4550715647200758,
+        "mesa": 0.553727337866498
       },
       "rank": {
         "tenaska": 1,
         "kearney": 2,
-        "maricopa": 3,
-        "sarpy": 4,
-        "loudoun": 5
+        "mesa": 3,
+        "henrico": 4,
+        "sarpy": 5
       },
       "flags": {
         "sarpy": [],
@@ -432,8 +450,10 @@
         "kearney": [
           "host-basin water stress"
         ],
-        "loudoun": [],
-        "maricopa": [
+        "henrico": [
+          "host-basin water stress"
+        ],
+        "mesa": [
           "host-basin water stress"
         ]
       },
@@ -441,33 +461,33 @@
         "sarpy": 0.23427331887201736,
         "tenaska": 0.5263919016630514,
         "kearney": 0.2472885032537961,
-        "loudoun": 0.40708604483007954,
-        "maricopa": 0.9790310918293564
+        "henrico": 0.5459146782357195,
+        "mesa": 0.9790310918293564
       },
       "E": {
         "sarpy": 0.7101370851370852,
         "tenaska": 0.7418831168831168,
         "kearney": 0.6572871572871573,
-        "loudoun": 0.650974025974026,
-        "maricopa": 0.7747113997113997
+        "henrico": 0.8086219336219336,
+        "mesa": 0.9435425685425686
       }
     },
     {
       "choice": "lambda (W,E)",
       "option": "(.25,.75)",
       "R": {
-        "sarpy": 0.5451217207702082,
-        "tenaska": 0.7866787795803423,
-        "kearney": 0.645586085209031,
-        "loudoun": 0.4305687428617162,
-        "maricopa": 0.5261960694856236
+        "sarpy": 0.48644717381274116,
+        "tenaska": 0.661419151190123,
+        "kearney": 0.5986492820856639,
+        "henrico": 0.49262032903535835,
+        "mesa": 0.5475317659177881
       },
       "rank": {
         "tenaska": 1,
         "kearney": 2,
-        "sarpy": 3,
-        "maricopa": 4,
-        "loudoun": 5
+        "mesa": 3,
+        "henrico": 4,
+        "sarpy": 5
       },
       "flags": {
         "sarpy": [],
@@ -475,8 +495,10 @@
         "kearney": [
           "host-basin water stress"
         ],
-        "loudoun": [],
-        "maricopa": [
+        "henrico": [
+          "host-basin water stress"
+        ],
+        "mesa": [
           "host-basin water stress"
         ]
       },
@@ -484,33 +506,33 @@
         "sarpy": 0.23427331887201736,
         "tenaska": 0.5263919016630514,
         "kearney": 0.2472885032537961,
-        "loudoun": 0.40708604483007954,
-        "maricopa": 0.9790310918293564
+        "henrico": 0.5459146782357195,
+        "mesa": 0.9790310918293564
       },
       "E": {
         "sarpy": 0.7101370851370852,
         "tenaska": 0.7418831168831168,
         "kearney": 0.6572871572871573,
-        "loudoun": 0.650974025974026,
-        "maricopa": 0.7747113997113997
+        "henrico": 0.8086219336219336,
+        "mesa": 0.9435425685425686
       }
     },
     {
-      "choice": "unverified tariff score",
-      "option": "0.75",
+      "choice": "Nebraska cost-allocation score",
+      "option": "1.0 (terms not verified)",
       "R": {
-        "sarpy": 0.500147382128301,
-        "tenaska": 0.760445295182829,
-        "kearney": 0.6128216615663242,
-        "loudoun": 0.41441949611211115,
-        "maricopa": 0.5424727441365776
+        "sarpy": 0.5019664405411817,
+        "tenaska": 0.6878471779363973,
+        "kearney": 0.6132945989649375,
+        "henrico": 0.47330726808536805,
+        "mesa": 0.550623970377082
       },
       "rank": {
         "tenaska": 1,
         "kearney": 2,
-        "maricopa": 3,
+        "mesa": 3,
         "sarpy": 4,
-        "loudoun": 5
+        "henrico": 5
       },
       "flags": {
         "sarpy": [],
@@ -518,8 +540,10 @@
         "kearney": [
           "host-basin water stress"
         ],
-        "loudoun": [],
-        "maricopa": [
+        "henrico": [
+          "host-basin water stress"
+        ],
+        "mesa": [
           "host-basin water stress"
         ]
       },
@@ -527,33 +551,78 @@
         "sarpy": 0.23427331887201736,
         "tenaska": 0.5263919016630514,
         "kearney": 0.2472885032537961,
-        "loudoun": 0.40708604483007954,
-        "maricopa": 0.9790310918293564
+        "henrico": 0.5459146782357195,
+        "mesa": 0.9790310918293564
       },
       "E": {
         "sarpy": 0.7101370851370852,
         "tenaska": 0.7418831168831168,
         "kearney": 0.6572871572871573,
-        "loudoun": 0.650974025974026,
-        "maricopa": 0.7747113997113997
+        "henrico": 0.8086219336219336,
+        "mesa": 0.9435425685425686
+      }
+    },
+    {
+      "choice": "Mesa energy",
+      "option": "Meta FY2024 reported (commissioning year)",
+      "R": {
+        "sarpy": 0.4597061444795678,
+        "tenaska": 0.6505610897633763,
+        "kearney": 0.5811505713437436,
+        "henrico": 0.47330726808536805,
+        "mesa": 0.4502574088504177
+      },
+      "rank": {
+        "tenaska": 1,
+        "kearney": 2,
+        "henrico": 3,
+        "sarpy": 4,
+        "mesa": 5
+      },
+      "flags": {
+        "sarpy": [],
+        "tenaska": [],
+        "kearney": [
+          "host-basin water stress"
+        ],
+        "henrico": [
+          "host-basin water stress"
+        ],
+        "mesa": [
+          "host-basin water stress"
+        ]
+      },
+      "W": {
+        "sarpy": 0.23427331887201736,
+        "tenaska": 0.5263919016630514,
+        "kearney": 0.2472885032537961,
+        "henrico": 0.5459146782357195,
+        "mesa": 1.0
+      },
+      "E": {
+        "sarpy": 0.7101370851370852,
+        "tenaska": 0.7418831168831168,
+        "kearney": 0.6572871572871573,
+        "henrico": 0.8086219336219336,
+        "mesa": 0.5539321789321789
       }
     },
     {
       "choice": "power-mean p",
       "option": "1",
       "R": {
-        "sarpy": 0.4892804493905582,
-        "tenaska": 0.7709040300619813,
-        "kearney": 0.6225420111949166,
-        "loudoun": 0.4009544400585049,
-        "maricopa": 0.5102980931624818
+        "sarpy": 0.39468997320008203,
+        "tenaska": 0.6453706967286479,
+        "kearney": 0.5722848683377737,
+        "henrico": 0.4071572716686166,
+        "mesa": 0.4485981947456158
       },
       "rank": {
         "tenaska": 1,
         "kearney": 2,
-        "maricopa": 3,
-        "sarpy": 4,
-        "loudoun": 5
+        "mesa": 3,
+        "henrico": 4,
+        "sarpy": 5
       },
       "flags": {
         "sarpy": [],
@@ -561,8 +630,10 @@
         "kearney": [
           "host-basin water stress"
         ],
-        "loudoun": [],
-        "maricopa": [
+        "henrico": [
+          "host-basin water stress"
+        ],
+        "mesa": [
           "host-basin water stress"
         ]
       },
@@ -570,33 +641,33 @@
         "sarpy": 0.23427331887201736,
         "tenaska": 0.5263919016630514,
         "kearney": 0.2472885032537961,
-        "loudoun": 0.40708604483007954,
-        "maricopa": 0.9790310918293564
+        "henrico": 0.5459146782357195,
+        "mesa": 0.9790310918293564
       },
       "E": {
         "sarpy": 0.7101370851370852,
         "tenaska": 0.7418831168831168,
         "kearney": 0.6572871572871573,
-        "loudoun": 0.650974025974026,
-        "maricopa": 0.7747113997113997
+        "henrico": 0.8086219336219336,
+        "mesa": 0.9435425685425686
       }
     },
     {
       "choice": "power-mean p",
       "option": "4",
       "R": {
-        "sarpy": 0.5690827463731813,
-        "tenaska": 0.7902205410865795,
-        "kearney": 0.6405935818869444,
-        "loudoun": 0.43819078842433135,
-        "maricopa": 0.6150707041694956
+        "sarpy": 0.5175671079003115,
+        "tenaska": 0.659718327334998,
+        "kearney": 0.5983168104592531,
+        "henrico": 0.5285089887171498,
+        "mesa": 0.6695508955005548
       },
       "rank": {
-        "tenaska": 1,
-        "kearney": 2,
-        "maricopa": 3,
-        "sarpy": 4,
-        "loudoun": 5
+        "mesa": 1,
+        "tenaska": 2,
+        "kearney": 3,
+        "henrico": 4,
+        "sarpy": 5
       },
       "flags": {
         "sarpy": [],
@@ -604,8 +675,10 @@
         "kearney": [
           "host-basin water stress"
         ],
-        "loudoun": [],
-        "maricopa": [
+        "henrico": [
+          "host-basin water stress"
+        ],
+        "mesa": [
           "host-basin water stress"
         ]
       },
@@ -613,33 +686,33 @@
         "sarpy": 0.23427331887201736,
         "tenaska": 0.5263919016630514,
         "kearney": 0.2472885032537961,
-        "loudoun": 0.40708604483007954,
-        "maricopa": 0.9790310918293564
+        "henrico": 0.5459146782357195,
+        "mesa": 0.9790310918293564
       },
       "E": {
         "sarpy": 0.7101370851370852,
         "tenaska": 0.7418831168831168,
         "kearney": 0.6572871572871573,
-        "loudoun": 0.650974025974026,
-        "maricopa": 0.7747113997113997
+        "henrico": 0.8086219336219336,
+        "mesa": 0.9435425685425686
       }
     },
     {
       "choice": "Sarpy location",
       "option": "north Sarpy (basin 742951)",
       "R": {
-        "sarpy": 0.5210065214397992,
-        "tenaska": 0.7775718231745964,
-        "kearney": 0.6293936900279516,
-        "loudoun": 0.41441949611211115,
-        "maricopa": 0.5424727441365776
+        "sarpy": 0.4592613175935138,
+        "tenaska": 0.6505610897633763,
+        "kearney": 0.5811505713437436,
+        "henrico": 0.47330726808536805,
+        "mesa": 0.550623970377082
       },
       "rank": {
         "tenaska": 1,
         "kearney": 2,
-        "maricopa": 3,
-        "sarpy": 4,
-        "loudoun": 5
+        "mesa": 3,
+        "henrico": 4,
+        "sarpy": 5
       },
       "flags": {
         "sarpy": [],
@@ -647,8 +720,10 @@
         "kearney": [
           "host-basin water stress"
         ],
-        "loudoun": [],
-        "maricopa": [
+        "henrico": [
+          "host-basin water stress"
+        ],
+        "mesa": [
           "host-basin water stress"
         ]
       },
@@ -656,33 +731,33 @@
         "sarpy": 0.2299349240780911,
         "tenaska": 0.5263919016630514,
         "kearney": 0.2472885032537961,
-        "loudoun": 0.40708604483007954,
-        "maricopa": 0.9790310918293564
+        "henrico": 0.5459146782357195,
+        "mesa": 0.9790310918293564
       },
       "E": {
         "sarpy": 0.7101370851370852,
         "tenaska": 0.7418831168831168,
         "kearney": 0.6572871572871573,
-        "loudoun": 0.650974025974026,
-        "maricopa": 0.7747113997113997
+        "henrico": 0.8086219336219336,
+        "mesa": 0.9435425685425686
       }
     },
     {
       "choice": "Tenaska location",
       "option": "Otoe Co. internal point",
       "R": {
-        "sarpy": 0.5213986735860946,
-        "tenaska": 0.7379666436919097,
-        "kearney": 0.6293936900279516,
-        "loudoun": 0.41441949611211115,
-        "maricopa": 0.5424727441365776
+        "sarpy": 0.4597061444795678,
+        "tenaska": 0.6089741058038292,
+        "kearney": 0.5811505713437436,
+        "henrico": 0.47330726808536805,
+        "mesa": 0.550623970377082
       },
       "rank": {
         "tenaska": 1,
         "kearney": 2,
-        "maricopa": 3,
-        "sarpy": 4,
-        "loudoun": 5
+        "mesa": 3,
+        "henrico": 4,
+        "sarpy": 5
       },
       "flags": {
         "sarpy": [],
@@ -690,8 +765,10 @@
         "kearney": [
           "host-basin water stress"
         ],
-        "loudoun": [],
-        "maricopa": [
+        "henrico": [
+          "host-basin water stress"
+        ],
+        "mesa": [
           "host-basin water stress"
         ]
       },
@@ -699,33 +776,33 @@
         "sarpy": 0.23427331887201736,
         "tenaska": 0.22415039768618944,
         "kearney": 0.2472885032537961,
-        "loudoun": 0.40708604483007954,
-        "maricopa": 0.9790310918293564
+        "henrico": 0.5459146782357195,
+        "mesa": 0.9790310918293564
       },
       "E": {
         "sarpy": 0.7101370851370852,
         "tenaska": 0.7418831168831168,
         "kearney": 0.6572871572871573,
-        "loudoun": 0.650974025974026,
-        "maricopa": 0.7747113997113997
+        "henrico": 0.8086219336219336,
+        "mesa": 0.9435425685425686
       }
     },
     {
       "choice": "Tenaska size",
       "option": "3,000 MW",
       "R": {
-        "sarpy": 0.5213986735860946,
-        "tenaska": 0.779252586443659,
-        "kearney": 0.6293936900279516,
-        "loudoun": 0.41441949611211115,
-        "maricopa": 0.5424727441365776
+        "sarpy": 0.4597061444795678,
+        "tenaska": 0.6523723369253962,
+        "kearney": 0.5811505713437436,
+        "henrico": 0.47330726808536805,
+        "mesa": 0.550623970377082
       },
       "rank": {
         "tenaska": 1,
         "kearney": 2,
-        "maricopa": 3,
-        "sarpy": 4,
-        "loudoun": 5
+        "mesa": 3,
+        "henrico": 4,
+        "sarpy": 5
       },
       "flags": {
         "sarpy": [],
@@ -733,8 +810,10 @@
         "kearney": [
           "host-basin water stress"
         ],
-        "loudoun": [],
-        "maricopa": [
+        "henrico": [
+          "host-basin water stress"
+        ],
+        "mesa": [
           "host-basin water stress"
         ]
       },
@@ -742,33 +821,33 @@
         "sarpy": 0.23427331887201736,
         "tenaska": 0.5263919016630514,
         "kearney": 0.2472885032537961,
-        "loudoun": 0.40708604483007954,
-        "maricopa": 0.9790310918293564
+        "henrico": 0.5459146782357195,
+        "mesa": 0.9790310918293564
       },
       "E": {
         "sarpy": 0.7101370851370852,
         "tenaska": 0.7523448773448773,
         "kearney": 0.6572871572871573,
-        "loudoun": 0.650974025974026,
-        "maricopa": 0.7747113997113997
+        "henrico": 0.8086219336219336,
+        "mesa": 0.9435425685425686
       }
     },
     {
       "choice": "capacity factor (proposed)",
       "option": "0.8",
       "R": {
-        "sarpy": 0.5213986735860946,
-        "tenaska": 0.7780944444957251,
-        "kearney": 0.6327194390422792,
-        "loudoun": 0.41441949611211115,
-        "maricopa": 0.5424727441365776
+        "sarpy": 0.4597061444795678,
+        "tenaska": 0.6511240521169493,
+        "kearney": 0.5840231819038927,
+        "henrico": 0.47330726808536805,
+        "mesa": 0.550623970377082
       },
       "rank": {
         "tenaska": 1,
         "kearney": 2,
-        "maricopa": 3,
-        "sarpy": 4,
-        "loudoun": 5
+        "mesa": 3,
+        "henrico": 4,
+        "sarpy": 5
       },
       "flags": {
         "sarpy": [],
@@ -776,8 +855,10 @@
         "kearney": [
           "host-basin water stress"
         ],
-        "loudoun": [],
-        "maricopa": [
+        "henrico": [
+          "host-basin water stress"
+        ],
+        "mesa": [
           "host-basin water stress"
         ]
       },
@@ -785,113 +866,113 @@
         "sarpy": 0.23427331887201736,
         "tenaska": 0.5263919016630514,
         "kearney": 0.23644251626898047,
-        "loudoun": 0.40708604483007954,
-        "maricopa": 0.9790310918293564
+        "henrico": 0.5459146782357195,
+        "mesa": 0.9790310918293564
       },
       "E": {
         "sarpy": 0.7101370851370852,
         "tenaska": 0.7451298701298701,
         "kearney": 0.676948051948052,
-        "loudoun": 0.650974025974026,
-        "maricopa": 0.7747113997113997
+        "henrico": 0.8086219336219336,
+        "mesa": 0.9435425685425686
       }
     }
   ],
   "joint": {
     "draws": 2000,
-    "distinct_data_configs": 1774,
+    "distinct_data_configs": 1881,
     "rank_freq": {
       "sarpy": [
         0.0,
-        0.01,
-        0.374,
-        0.4875,
-        0.1285
+        0.008,
+        0.3375,
+        0.2515,
+        0.403
       ],
       "tenaska": [
-        0.886,
-        0.1115,
-        0.0025,
-        0.0,
+        0.6555,
+        0.276,
+        0.0645,
+        0.004,
         0.0
       ],
       "kearney": [
-        0.0,
-        0.6965,
-        0.281,
-        0.0205,
-        0.002
+        0.1565,
+        0.5625,
+        0.1805,
+        0.0955,
+        0.005
       ],
-      "loudoun": [
-        0.0,
-        0.0035,
-        0.0125,
-        0.149,
-        0.835
+      "henrico": [
+        0.0055,
+        0.0555,
+        0.1905,
+        0.476,
+        0.2725
       ],
-      "maricopa": [
-        0.114,
-        0.1785,
-        0.33,
-        0.343,
-        0.0345
+      "mesa": [
+        0.1825,
+        0.098,
+        0.227,
+        0.173,
+        0.3195
       ]
     },
     "pairwise": {
       "sarpy>tenaska": 0.0,
-      "sarpy>kearney": 0.0195,
-      "sarpy>loudoun": 0.8705,
-      "sarpy>maricopa": 0.3755,
+      "sarpy>kearney": 0.016,
+      "sarpy>henrico": 0.4935,
+      "sarpy>mesa": 0.441,
       "tenaska>sarpy": 1.0,
-      "tenaska>kearney": 1.0,
-      "tenaska>loudoun": 0.9975,
-      "tenaska>maricopa": 0.886,
-      "kearney>sarpy": 0.9805,
-      "kearney>tenaska": 0.0,
-      "kearney>loudoun": 0.985,
-      "kearney>maricopa": 0.7065,
-      "loudoun>sarpy": 0.1295,
-      "loudoun>tenaska": 0.0025,
-      "loudoun>kearney": 0.015,
-      "loudoun>maricopa": 0.0375,
-      "maricopa>sarpy": 0.6245,
-      "maricopa>tenaska": 0.114,
-      "maricopa>kearney": 0.2935,
-      "maricopa>loudoun": 0.9625
+      "tenaska>kearney": 0.813,
+      "tenaska>henrico": 0.961,
+      "tenaska>mesa": 0.809,
+      "kearney>sarpy": 0.984,
+      "kearney>tenaska": 0.187,
+      "kearney>henrico": 0.878,
+      "kearney>mesa": 0.721,
+      "henrico>sarpy": 0.5065,
+      "henrico>tenaska": 0.039,
+      "henrico>kearney": 0.122,
+      "henrico>mesa": 0.378,
+      "mesa>sarpy": 0.559,
+      "mesa>tenaska": 0.191,
+      "mesa>kearney": 0.279,
+      "mesa>henrico": 0.622
     },
     "R_quantiles": {
       "sarpy": {
-        "p05": 0.34722198119399666,
-        "median": 0.48462955719333,
-        "p95": 0.6050046103467254
+        "p05": 0.2629354222604989,
+        "median": 0.44838796814825477,
+        "p95": 0.5992361335995171
       },
       "tenaska": {
-        "p05": 0.6002073779181842,
-        "median": 0.7325202338898618,
-        "p95": 0.8420821004960032
+        "p05": 0.5115114082106631,
+        "median": 0.6255572200477166,
+        "p95": 0.7290381392684433
       },
       "kearney": {
-        "p05": 0.4858479931702332,
-        "median": 0.6028461387789494,
-        "p95": 0.6780934431642217
+        "p05": 0.4681516994400967,
+        "median": 0.5749869104269224,
+        "p95": 0.660834601511908
       },
-      "loudoun": {
-        "p05": 0.32201581038894694,
-        "median": 0.3980931831411312,
-        "p95": 0.4858116201196144
+      "henrico": {
+        "p05": 0.28567344554416924,
+        "median": 0.45729518405114655,
+        "p95": 0.5730858253671128
       },
-      "maricopa": {
-        "p05": 0.41435558757859314,
-        "median": 0.515604148480064,
-        "p95": 0.7341430845939245
+      "mesa": {
+        "p05": 0.28207463575255626,
+        "median": 0.4712321896218252,
+        "p95": 0.719248374997644
       }
     },
     "flag_freq": {
       "sarpy": 0.0,
       "tenaska": 0.0,
       "kearney": 1.0,
-      "loudoun": 0.0,
-      "maricopa": 1.0
+      "henrico": 1.0,
+      "mesa": 1.0
     }
   }
 }

@@ -23,7 +23,7 @@
         "facility_share": 0.005222327222083855,
         "cluster_share": 0.5786785799628655,
         "avg_load_MW": 143.6345890410959,
-        "tariff_status": "not_tracked",
+        "tariff_status": "statute",
         "sovi": 10.62340967,
         "avert_region": "Central",
         "bpk_cents_per_kWh": 4.63,
@@ -46,10 +46,10 @@
         "G": 0.6892551892551892,
         "W": 0.23427331887201736,
         "E": 0.7101370851370852,
-        "C": 0.6929418556930503,
+        "C": 0.5262751890263837,
         "Rres": 0.4722052020045513,
         "C_parts": {
-          "cost_allocation": 1.0,
+          "cost_allocation": 0.5,
           "vulnerability": 0.17341040462427745,
           "health": 0.9054151624548736
         },
@@ -73,9 +73,9 @@
           "WNTW": 0.9108946608946609
         },
         "S_basin_pct": 0.35357917570498915,
-        "F": 0.35,
-        "O": 0.242,
-        "R": 0.5213986735860946,
+        "F": 0.2857142857142857,
+        "O": 0.0,
+        "R": 0.4597061444795678,
         "flags": []
       }
     },
@@ -101,7 +101,7 @@
         "facility_share": 0.021815054118710948,
         "cluster_share": 0.5786785799628655,
         "avg_load_MW": 600.0,
-        "tariff_status": "not_tracked",
+        "tariff_status": "statute",
         "sovi": 18.79770992,
         "avert_region": "Central",
         "bpk_cents_per_kWh": 4.63,
@@ -124,10 +124,10 @@
         "G": 0.6774891774891775,
         "W": 0.5263919016630514,
         "E": 0.7418831168831168,
-        "C": 0.8318934635476444,
+        "C": 0.6652267968809777,
         "Rres": 0.6341375092730841,
         "C_parts": {
-          "cost_allocation": 1.0,
+          "cost_allocation": 0.5,
           "vulnerability": 0.5173410404624278,
           "health": 0.9783393501805054
         },
@@ -151,16 +151,16 @@
           "WNTW": 0.950937950937951
         },
         "S_basin_pct": 0.5177151120751988,
-        "F": 0.911,
-        "O": 0.8,
-        "R": 0.7775718231745964,
+        "F": 0.75,
+        "O": 0.5,
+        "R": 0.6505610897633763,
         "flags": []
       }
     },
     "kearney": {
       "indicators": {
         "id": "kearney",
-        "label": "Kearney, Buffalo Co., NE (proposed)",
+        "label": "Kearney, Buffalo Co., NE (approved)",
         "state": "NE",
         "fips": "31019",
         "grid_unit": "MROW",
@@ -179,7 +179,7 @@
         "facility_share": 0.0021815054118710948,
         "cluster_share": 0.5786785799628655,
         "avg_load_MW": 60.0,
-        "tariff_status": "not_tracked",
+        "tariff_status": "statute",
         "sovi": 10.62340967,
         "avert_region": "Central",
         "bpk_cents_per_kWh": 4.63,
@@ -202,10 +202,10 @@
         "G": 0.7141747141747141,
         "W": 0.2472885032537961,
         "E": 0.6572871572871573,
-        "C": 0.6592475115293921,
+        "C": 0.4925808448627254,
         "Rres": 0.4522878302704767,
         "C_parts": {
-          "cost_allocation": 1.0,
+          "cost_allocation": 0.5,
           "vulnerability": 0.17341040462427745,
           "health": 0.8043321299638989
         },
@@ -229,102 +229,104 @@
           "WNTW": 0.946969696969697
         },
         "S_basin_pct": 0.8947939262472885,
-        "F": 0.684,
-        "O": 0.603,
-        "R": 0.6293936900279516,
+        "F": 0.5357142857142857,
+        "O": 0.6666666666666666,
+        "R": 0.5811505713437436,
         "flags": [
           "host-basin water stress"
         ]
       }
     },
-    "loudoun": {
+    "henrico": {
       "indicators": {
-        "id": "loudoun",
-        "label": "Loudoun Co., VA (representative)",
+        "id": "henrico",
+        "label": "Meta, Henrico Co., VA (operating)",
         "state": "VA",
-        "fips": "51107",
+        "fips": "51087",
         "grid_unit": "SRVC",
         "ba": "PJM",
-        "basin": 731801,
-        "mwh": 247156.23275000002,
-        "wue_L_per_kWh": 0.36,
-        "S_basin": 0.055798858778338,
+        "basin": 731905,
+        "mwh": 948859.0,
+        "wue_L_per_kWh": 0.09695855759391016,
+        "S_basin": 0.6978166259266124,
         "omega_grid": 968.6257566137217,
         "S_gen": 0.35135141904288225,
-        "direct_stress_L_per_MWh": 20.08758916020168,
+        "direct_stress_L_per_MWh": 67.6592935148935,
         "indirect_stress_L_per_MWh": 340.32803410771663,
-        "water_intensity_stress": 360.4156232679183,
-        "direct_water_L": 88976243.79,
-        "indirect_water_L": 239401892.94926587,
-        "facility_share": 0.0007736231187004918,
+        "water_intensity_stress": 407.9873276226101,
+        "direct_water_L": 92000000.0,
+        "indirect_water_L": 919089266.7947394,
+        "facility_share": 0.002970021231588908,
         "cluster_share": 0.8759789982015133,
-        "avg_load_MW": 28.214181820776258,
+        "avg_load_MW": 108.31723744292238,
         "tariff_status": "approved",
-        "sovi": 10.62340967,
+        "sovi": 22.42366412,
         "avert_region": "Mid-Atlantic",
         "bpk_cents_per_kWh": 5.26,
-        "health_usd": 13000417.842650002,
-        "haz_CWAV": 1.323527535e-06,
-        "haz_ERQK": 2.7533750002e-05,
-        "haz_HAIL": 1.756205145e-05,
-        "haz_HWAV": 3.138714e-09,
-        "haz_HRCN": 4.2077340491e-05,
-        "haz_ISTM": 3.94516524e-07,
-        "haz_IFLD": 0.000570770089222,
-        "haz_LNDS": 3.0691732e-08,
-        "haz_LTNG": 1.307405489e-06,
-        "haz_SWND": 6.300652342e-06,
-        "haz_TRND": 3.6801946851e-05,
-        "haz_WFIR": 4.24515486e-07,
-        "haz_WNTW": 1.404404477e-06
+        "health_usd": 49909983.4,
+        "haz_CWAV": 4.24930282e-07,
+        "haz_ERQK": 0.000128340488364,
+        "haz_HAIL": 2.062821317e-06,
+        "haz_HWAV": 3.60045e-09,
+        "haz_HRCN": 4.0811594616e-05,
+        "haz_ISTM": 9.589004788e-06,
+        "haz_IFLD": 0.000467929447536,
+        "haz_LNDS": 4.6120912e-08,
+        "haz_LTNG": 1.038280111e-06,
+        "haz_SWND": 7.059614924e-06,
+        "haz_TRND": 3.144625269e-05,
+        "haz_WFIR": 2.95245039e-07,
+        "haz_WNTW": 3.02219466e-07
       },
       "scores": {
-        "G": 0.517982017982018,
-        "W": 0.40708604483007954,
-        "E": 0.650974025974026,
-        "C": 0.3637601469084535,
-        "Rres": 0.5290300354020527,
+        "G": 0.4899267399267399,
+        "W": 0.5459146782357195,
+        "E": 0.8086219336219336,
+        "C": 0.5828770267732309,
+        "Rres": 0.6772683059288265,
         "C_parts": {
           "cost_allocation": 0.25,
-          "vulnerability": 0.17341040462427745,
-          "health": 0.6678700361010831
+          "vulnerability": 0.6040462427745664,
+          "health": 0.8945848375451263
         },
         "E_parts": {
-          "facility_share": 0.5209235209235209,
+          "facility_share": 0.8362193362193362,
           "cluster_share": 0.7810245310245311
         },
         "hazard_pct": {
-          "CWAV": 0.8593073593073594,
-          "ERQK": 0.38455988455988455,
-          "HAIL": 0.6176046176046176,
-          "HWAV": 0.36507936507936506,
-          "HRCN": 0.7056277056277056,
-          "ISTM": 0.30952380952380953,
-          "IFLD": 0.1847041847041847,
-          "LNDS": 0.38816738816738816,
-          "LTNG": 0.6991341991341992,
-          "SWND": 0.5295815295815296,
-          "TRND": 0.5382395382395382,
-          "WFIR": 0.41414141414141414,
-          "WNTW": 0.7380952380952381
+          "CWAV": 0.5768398268398268,
+          "ERQK": 0.8272005772005772,
+          "HAIL": 0.22402597402597402,
+          "HWAV": 0.4880952380952381,
+          "HRCN": 0.6028138528138528,
+          "ISTM": 0.8387445887445888,
+          "IFLD": 0.031385281385281384,
+          "LNDS": 0.6634199134199135,
+          "LTNG": 0.49963924963924966,
+          "SWND": 0.6432178932178932,
+          "TRND": 0.4274891774891775,
+          "WFIR": 0.281024531024531,
+          "WNTW": 0.26515151515151514
         },
-        "S_basin_pct": 0.20498915401301518,
-        "F": 0.267,
-        "O": 0.327,
-        "R": 0.41441949611211115,
-        "flags": []
+        "S_basin_pct": 0.8485177151120752,
+        "F": 0.2857142857142857,
+        "O": 0.0,
+        "R": 0.47330726808536805,
+        "flags": [
+          "host-basin water stress"
+        ]
       }
     },
-    "maricopa": {
+    "mesa": {
       "indicators": {
-        "id": "maricopa",
-        "label": "Maricopa Co., AZ (representative)",
+        "id": "mesa",
+        "label": "Meta, Mesa, Maricopa Co., AZ (operating)",
         "state": "AZ",
         "fips": "04013",
         "grid_unit": "AZNM",
         "ba": "SRP",
         "basin": 772250,
-        "mwh": 163481.50905,
+        "mwh": 1194545.0,
         "wue_L_per_kWh": 0.36,
         "S_basin": 1.0,
         "omega_grid": 1119.983796822678,
@@ -332,16 +334,16 @@
         "direct_stress_L_per_MWh": 360.0,
         "indirect_stress_L_per_MWh": 1001.9920310715779,
         "water_intensity_stress": 1361.992031071578,
-        "direct_water_L": 58853343.257999994,
-        "indirect_water_L": 183096641.21611997,
-        "facility_share": 0.0009312285387236142,
+        "direct_water_L": 430036200.0,
+        "indirect_water_L": 1337871044.5755458,
+        "facility_share": 0.006804404982886349,
         "cluster_share": 0.9296511865757947,
-        "avg_load_MW": 18.66227272260274,
+        "avg_load_MW": 136.36358447488584,
         "tariff_status": "pending",
         "sovi": 27.09923664,
         "avert_region": "Southwest",
         "bpk_cents_per_kWh": 0.88,
-        "health_usd": 1438637.2796399998,
+        "health_usd": 10511996.0,
         "haz_CWAV": 0.0,
         "haz_ERQK": 2.6292972726e-05,
         "haz_HAIL": 2.824805432e-05,
@@ -359,16 +361,16 @@
       "scores": {
         "G": 0.41364191364191366,
         "W": 0.9790310918293564,
-        "E": 0.7747113997113997,
-        "C": 0.4499773064001169,
-        "Rres": 0.876871245770378,
+        "E": 0.9435425685425686,
+        "C": 0.5823479441859171,
+        "Rres": 0.9612868301859625,
         "C_parts": {
           "cost_allocation": 0.5,
           "vulnerability": 0.6557080924855492,
-          "health": 0.19422382671480146
+          "health": 0.5913357400722021
         },
         "E_parts": {
-          "facility_share": 0.5815295815295816,
+          "facility_share": 0.9191919191919192,
           "cluster_share": 0.9678932178932179
         },
         "hazard_pct": {
@@ -387,9 +389,9 @@
           "WNTW": 0.09595959595959595
         },
         "S_basin_pct": 0.9515545914678236,
-        "F": 0.41,
-        "O": 0.401,
-        "R": 0.5424727441365776,
+        "F": 0.2857142857142857,
+        "O": 0.0,
+        "R": 0.550623970377082,
         "flags": [
           "host-basin water stress"
         ]
@@ -398,81 +400,87 @@
   },
   "p_sweep": {
     "1": {
-      "sarpy": 0.4892804493905582,
-      "tenaska": 0.7709040300619813,
-      "kearney": 0.6225420111949166,
-      "loudoun": 0.4009544400585049,
-      "maricopa": 0.5102980931624818
+      "sarpy": 0.39468997320008203,
+      "tenaska": 0.6453706967286479,
+      "kearney": 0.5722848683377737,
+      "henrico": 0.4071572716686166,
+      "mesa": 0.4485981947456158
     },
     "2": {
-      "sarpy": 0.5213986735860946,
-      "tenaska": 0.7775718231745964,
-      "kearney": 0.6293936900279516,
-      "loudoun": 0.41441949611211115,
-      "maricopa": 0.5424727441365776
+      "sarpy": 0.4597061444795678,
+      "tenaska": 0.6505610897633763,
+      "kearney": 0.5811505713437436,
+      "henrico": 0.47330726808536805,
+      "mesa": 0.550623970377082
     },
     "4": {
-      "sarpy": 0.5690827463731813,
-      "tenaska": 0.7902205410865795,
-      "kearney": 0.6405935818869444,
-      "loudoun": 0.43819078842433135,
-      "maricopa": 0.6150707041694956
+      "sarpy": 0.5175671079003115,
+      "tenaska": 0.659718327334998,
+      "kearney": 0.5983168104592531,
+      "henrico": 0.5285089887171498,
+      "mesa": 0.6695508955005548
     },
     "8": {
-      "sarpy": 0.618305244880153,
-      "tenaska": 0.8116891561086703,
-      "kearney": 0.6555309962955274,
-      "loudoun": 0.4693808981529432,
-      "maricopa": 0.7180969149494698
+      "sarpy": 0.5745078096433978,
+      "tenaska": 0.6739863255847911,
+      "kearney": 0.6265171573970961,
+      "henrico": 0.5764407701876116,
+      "mesa": 0.7879951685915633
     },
     "inf": {
-      "sarpy": 0.6929418556930503,
-      "tenaska": 0.911,
+      "sarpy": 0.6892551892551892,
+      "tenaska": 0.75,
       "kearney": 0.7141747141747141,
-      "loudoun": 0.5290300354020527,
-      "maricopa": 0.876871245770378
+      "henrico": 0.6772683059288265,
+      "mesa": 0.9612868301859625
     }
   },
   "crossovers_p": {
-    "kearney~maricopa": [
-      4.894302936084639
+    "kearney~mesa": [
+      2.479690813114966
+    ],
+    "henrico~sarpy": [
+      8.999926035335474
+    ],
+    "mesa~tenaska": [
+      3.768913699977146
     ]
   },
   "dirichlet": {
     "sarpy": {
-      "median": 0.5183590187191537,
-      "p05": 0.3980324164287478,
-      "p95": 0.6274939453855678,
-      "sd": 0.07018353574696047,
-      "avg_rank_shift": 0.5033
+      "median": 0.45703738741697236,
+      "p05": 0.32538045244593905,
+      "p95": 0.5741096480587126,
+      "sd": 0.07523857651533397,
+      "avg_rank_shift": 0.6671
     },
     "tenaska": {
-      "median": 0.7778135891017327,
-      "p05": 0.7072992553563834,
-      "p95": 0.8434433821256324,
-      "sd": 0.041337958822905065,
-      "avg_rank_shift": 0.0361
+      "median": 0.6533568669365916,
+      "p05": 0.5920842845982295,
+      "p95": 0.6988066305825104,
+      "sd": 0.03219748804777881,
+      "avg_rank_shift": 0.3255
     },
     "kearney": {
-      "median": 0.6338395138154747,
-      "p05": 0.5614462165049762,
-      "p95": 0.6773765198596097,
-      "sd": 0.035435578541205846,
-      "avg_rank_shift": 0.2252
+      "median": 0.5789099200304367,
+      "p05": 0.5142277990309935,
+      "p95": 0.6502860389743879,
+      "sd": 0.04125851252584333,
+      "avg_rank_shift": 0.6533
     },
-    "loudoun": {
-      "median": 0.41225624857414334,
-      "p05": 0.3428579798332672,
-      "p95": 0.4824673500470836,
-      "sd": 0.04267978604465415,
-      "avg_rank_shift": 0.0784
+    "henrico": {
+      "median": 0.4733234012962114,
+      "p05": 0.3334030334101851,
+      "p95": 0.5791701330082316,
+      "sd": 0.07479822792986553,
+      "avg_rank_shift": 0.4252
     },
-    "maricopa": {
-      "median": 0.519849919433429,
-      "p05": 0.4262957592205425,
-      "p95": 0.6969291093205578,
-      "sd": 0.08512155821466531,
-      "avg_rank_shift": 0.7306
+    "mesa": {
+      "median": 0.5278192612929771,
+      "p05": 0.34983749209084586,
+      "p95": 0.745304301946496,
+      "sd": 0.12090958597767512,
+      "avg_rank_shift": 0.9521
     }
   },
   "additive_water": {
@@ -480,29 +488,29 @@
       "sarpy": 0.23427331887201736,
       "tenaska": 0.5263919016630514,
       "kearney": 0.2472885032537961,
-      "loudoun": 0.40708604483007954,
-      "maricopa": 0.9790310918293564
+      "henrico": 0.5459146782357195,
+      "mesa": 0.9790310918293564
     },
     "W_add": {
       "sarpy": 0.285804864573845,
       "tenaska": 0.45183884866639745,
       "kearney": 0.4211085522094199,
-      "loudoun": 0.4686309562936461,
-      "maricopa": 0.7948690108397267
+      "henrico": 0.504513096568411,
+      "mesa": 0.7948690108397267
     },
-    "max_abs_dR": 0.028979633122825144,
-    "rank_changes": 2,
-    "sd_W_mult": 0.2724077442392936,
-    "sd_W_add": 0.16801530910097828
+    "max_abs_dR": 0.03151316935041404,
+    "rank_changes": 0,
+    "sd_W_mult": 0.27075183153653354,
+    "sd_W_add": 0.16795265316126065
   },
   "portfolio": {
-    "mu_P": 0.5127851789600167,
+    "mu_P": 0.5039419836781047,
     "N_eff": 3.508771929824561,
     "HHI_state": 0.38500000000000006,
     "HHI_grid_unit": 0.38500000000000006,
     "HHI_balancing_authority": 0.38500000000000006,
     "HHI_basin": 0.28500000000000003,
-    "HHI_sponsor": 0.28500000000000003
+    "HHI_sponsor": 0.7349999999999999
   },
   "grid_variants": {
     "rebuttal_method (subregion, all-tower, no hydro)": {
@@ -511,12 +519,12 @@
         "omega_grid": 1231.0671237895237,
         "S_gen": 0.3238101358002428
       },
-      "loudoun": {
+      "henrico": {
         "unit": "SRVC",
         "omega_grid": 1701.9182187255135,
         "S_gen": 0.3157678890971787
       },
-      "maricopa": {
+      "mesa": {
         "unit": "AZNM",
         "omega_grid": 1169.8410133732295,
         "S_gen": 0.8815058371868902
@@ -528,12 +536,12 @@
         "omega_grid": 886.9186411588715,
         "S_gen": 0.3389045624196758
       },
-      "loudoun": {
+      "henrico": {
         "unit": "SRVC",
         "omega_grid": 968.6257566137217,
         "S_gen": 0.35135141904288225
       },
-      "maricopa": {
+      "mesa": {
         "unit": "AZNM",
         "omega_grid": 1119.983796822678,
         "S_gen": 0.8946486850204127
@@ -545,12 +553,12 @@
         "omega_grid": 886.9186411588715,
         "S_gen": 0.3389045624196758
       },
-      "loudoun": {
+      "henrico": {
         "unit": "SRVC",
         "omega_grid": 1066.639491294623,
         "S_gen": 0.32773924362146334
       },
-      "maricopa": {
+      "mesa": {
         "unit": "AZNM",
         "omega_grid": 1119.983796822678,
         "S_gen": 0.8946486850204127
@@ -562,12 +570,12 @@
         "omega_grid": 1591.224701545222,
         "S_gen": 0.23727688538149205
       },
-      "loudoun": {
+      "henrico": {
         "unit": "SRVC",
         "omega_grid": 1293.3214040565426,
         "S_gen": 0.35625402952615465
       },
-      "maricopa": {
+      "mesa": {
         "unit": "AZNM",
         "omega_grid": 1574.4140072380214,
         "S_gen": 0.6769358449483346
@@ -579,12 +587,12 @@
         "omega_grid": 965.2305293482717,
         "S_gen": 0.2560022319894256
       },
-      "loudoun": {
+      "henrico": {
         "unit": "PJM",
         "omega_grid": 1131.5065798952362,
         "S_gen": 0.25445753579617536
       },
-      "maricopa": {
+      "mesa": {
         "unit": "SRP",
         "omega_grid": 1638.5414557180713,
         "S_gen": 1.0
@@ -654,9 +662,10 @@
         "lambda_E": 0.5
       },
       "community": {
-        "_doc": "C = mean of cost-allocation rubric (absolute), pct(NRI SOVI score), pct(annual health damages, USD). Health = MWh x EPA benefits-per-kWh (low) for the AVERT region of the serving BA.",
+        "_doc": "C = mean of cost-allocation rubric (absolute), pct(NRI SOVI score), pct(annual health damages, USD). Health = MWh x EPA benefits-per-kWh (low) for the AVERT region of the serving BA. Cost-allocation rubric: EEI-tracked approved large-load tariff .25; statewide statute enabling cost allocation for public power (NE LB1010) or EEI pending .5; neither 1.0.",
         "tariff_rubric": {
           "approved": 0.25,
+          "statute": 0.5,
           "pending": 0.5,
           "not_tracked": 1.0
         },
@@ -709,8 +718,8 @@
           "sarpy": 0.3,
           "tenaska": 0.1,
           "kearney": 0.05,
-          "loudoun": 0.4,
-          "maricopa": 0.15
+          "henrico": 0.4,
+          "mesa": 0.15
         }
       }
     }

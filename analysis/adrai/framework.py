@@ -105,6 +105,10 @@ def build_omega(model: dict) -> list[Facility]:
     return out
 
 
+# Author-coded components are the unweighted mean of these documented sub-indicators (see config/sites.json).
+SUBINDICATORS = {"F": ("intermediation", "disclosure_deficit"), "O": ("contract", "counterparty", "completion")}
+
+
 # ----------------------------------------------------------------- indicators
 def _bpk_region(fips: str, state: str) -> str | None:
     ba = grid.unit_for_county(fips, "ba")
@@ -221,8 +225,9 @@ class Model:
                 if "score" in c:
                     out[comp] = c["score"]
                 else:
-                    subs = [v for k, v in c.items() if isinstance(v, (int, float))]
-                    out[comp] = sum(subs) / len(subs) if subs else None
+                    keys = SUBINDICATORS[comp]
+                    subs = [c[k] for k in keys if isinstance(c.get(k), (int, float))]
+                    out[comp] = sum(subs) / len(keys) if len(subs) == len(keys) else None
         ag = cfg["aggregation"]
         comps = {k: out.get(k) for k in ag["components"]}
         if all(v is not None for v in comps.values()):

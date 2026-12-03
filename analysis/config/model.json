@@ -60,9 +60,10 @@
     "lambda_E": 0.5
   },
   "community": {
-    "_doc": "C = mean of cost-allocation rubric (absolute), pct(NRI SOVI score), pct(annual health damages, USD). Health = MWh x EPA benefits-per-kWh (low) for the AVERT region of the serving BA.",
+    "_doc": "C = mean of cost-allocation rubric (absolute), pct(NRI SOVI score), pct(annual health damages, USD). Health = MWh x EPA benefits-per-kWh (low) for the AVERT region of the serving BA. Cost-allocation rubric: EEI-tracked approved large-load tariff .25; statewide statute enabling cost allocation for public power (NE LB1010) or EEI pending .5; neither 1.0.",
     "tariff_rubric": {
       "approved": 0.25,
+      "statute": 0.5,
       "pending": 0.5,
       "not_tracked": 1.0
     },
@@ -115,8 +116,8 @@
       "sarpy": 0.3,
       "tenaska": 0.1,
       "kearney": 0.05,
-      "loudoun": 0.4,
-      "maricopa": 0.15
+      "henrico": 0.4,
+      "mesa": 0.15
     }
   }
 }

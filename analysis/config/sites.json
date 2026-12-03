@@ -15,16 +15,25 @@
       "direct_water_source": "Meta 2025 Environmental Data Index, Sarpy water withdrawal, 2024 (reported; withdrawal, not consumption)",
       "sponsor": "Meta",
       "F": {
-        "score": 0.35,
         "intermediation": 0.0,
-        "disclosure_deficit": 0.571,
-        "source": "author-coded, rebuttal Table F"
+        "disclosure_deficit": 0.5714285714285714,
+        "fields": {
+          "electricity_use": "available (Meta 2025 Environmental Data Index, site table)",
+          "contracted_MW": "not available",
+          "cooling_type": "not available (fact sheet describes efficiency, not type)",
+          "site_PUE": "not available (fleet-wide only)",
+          "site_WUE": "not available (fleet-wide only)",
+          "water_source": "available (Metropolitan Utilities District, Meta fact sheet)",
+          "ownership": "available (Meta, own disclosures)"
+        },
+        "source": "Meta 2025 Environmental Data Index; Meta Sarpy Data Center fact sheet (Sept 2026)"
       },
       "O": {
-        "score": 0.242,
-        "contract_risk": 0.0,
-        "completion_risk": 0.15,
-        "source": "author-coded, rebuttal Table O"
+        "contract": 0.0,
+        "counterparty": 0.0,
+        "completion": 0.0,
+        "notes": "owner-occupied and operating; Meta rated AA- by S&P (outlook negative since 30 Oct 2026, Bloomberg)",
+        "source": "Meta fact sheet; Bloomberg 30 Oct 2026"
       }
     },
     {
@@ -41,21 +50,36 @@
       "capacity_factor_source": "facility-sheet low capacity factor",
       "sponsor": "Google/Tenaska",
       "F": {
-        "score": 0.911,
-        "intermediation": 0.8,
-        "disclosure_deficit": 0.857,
-        "source": "author-coded, rebuttal Table F"
+        "intermediation": 0.5,
+        "disclosure_deficit": 1.0,
+        "fields": {
+          "electricity_use": "not available (planning documents reported by Flatwater Free Press are neither an operator disclosure nor a government record)",
+          "contracted_MW": "not available (planning documents reported by Flatwater Free Press are neither an operator disclosure nor a government record)",
+          "cooling_type": "not available (planning documents reported by Flatwater Free Press are neither an operator disclosure nor a government record)",
+          "site_PUE": "not available (planning documents reported by Flatwater Free Press are neither an operator disclosure nor a government record)",
+          "site_WUE": "not available (planning documents reported by Flatwater Free Press are neither an operator disclosure nor a government record)",
+          "water_source": "not available (planning documents reported by Flatwater Free Press are neither an operator disclosure nor a government record)",
+          "ownership": "not available (planning documents reported by Flatwater Free Press are neither an operator disclosure nor a government record)"
+        },
+        "notes": "Google (SEC filer) reported as the data-center user in planning documents; Tenaska (private) developing the power plant; Google did not respond to inquiries",
+        "source": "Flatwater Free Press, 13 Mar 2026"
       },
       "O": {
-        "score": 0.8,
-        "contract_risk": "high",
-        "completion_risk": 0.75,
-        "source": "author-coded, rebuttal Table O"
+        "contract": 0.5,
+        "counterparty": 0.0,
+        "completion": 1.0,
+        "completion_items": {
+          "land_use_approval_pending": 1,
+          "power_supply_not_secured": 1,
+          "host_county_moratorium": 1
+        },
+        "notes": "end user (Google) reported, no disclosed contract; Alphabet rated AA+ (S&P) / Aa2 (Moody's); site undisclosed, new gas plant not yet built; Gage and Otoe counties both under moratoria",
+        "source": "Flatwater Free Press 13 Mar 2026; Investing.com 15 May 2026; KLKN 16 Sep 2026; Nebraska Public Media Oct 2026"
       }
     },
     {
       "id": "kearney",
-      "label": "Kearney, Buffalo Co., NE (proposed)",
+      "label": "Kearney, Buffalo Co., NE (approved)",
       "state": "NE",
       "county_fips": "31019",
       "lat": 40.7,
@@ -69,61 +93,102 @@
       "direct_water_source": "KSNB, 21 Aug 2026: developer projects ~3.6 million gal/yr (closed-loop chilled water)",
       "sponsor": "SDV/MARA",
       "F": {
-        "score": 0.684,
-        "source": "author-coded, rebuttal Table 3"
+        "intermediation": 0.5,
+        "disclosure_deficit": 0.5714285714285714,
+        "fields": {
+          "electricity_use": "not available",
+          "contracted_MW": "available (100 MW existing, 368 MW at build-out; city CUP record)",
+          "cooling_type": "available (closed-loop chilled water; city CUP record)",
+          "site_PUE": "not available",
+          "site_WUE": "not available",
+          "water_source": "not available",
+          "ownership": "available (SDV and MARA named as partners and owners at the city hearing)"
+        },
+        "notes": "MARA (SEC filer) and Starwood Digital Ventures (private) named as partners and owners; ownership structure not disclosed",
+        "source": "KSNB 21 Aug 2026; Central Nebraska Today 9 Sep 2026"
       },
       "O": {
-        "score": 0.603,
-        "source": "author-coded, rebuttal Table 3"
+        "contract": 1.0,
+        "counterparty": 1.0,
+        "completion": 0.0,
+        "completion_items": {
+          "land_use_approval_pending": 0,
+          "power_supply_not_secured": 0,
+          "host_county_moratorium": 0
+        },
+        "notes": "no end user disclosed; CUP approved 8 Sep 2026; existing 100 MW capacity reused; Buffalo County adopted regulations, not a moratorium",
+        "source": "Central Nebraska Today 9 Sep 2026; Nebraska Public Media Oct 2026"
       }
     },
     {
-      "id": "loudoun",
-      "label": "Loudoun Co., VA (representative)",
+      "id": "henrico",
+      "label": "Meta, Henrico Co., VA (operating)",
       "state": "VA",
-      "county_fips": "51107",
-      "lat": 39.03,
-      "lon": -77.48,
-      "location_source": "Ashburn ('Data Center Alley'); representative campus",
-      "mwh": "omega_county_median",
-      "mwh_source": "median energy estimate of reference-set facilities in the county",
-      "sponsor": "Loudoun operator",
+      "county_fips": "51087",
+      "lat": 37.48276,
+      "lon": -77.2365,
+      "location_source": "Meta Henrico campus, White Oak Technology Park (IM3 Open Source Data Center Atlas coordinates)",
+      "mwh": 948859,
+      "mwh_source": "Meta 2025 Environmental Data Index, Henrico electricity use, 2024 (reported)",
+      "direct_water_L": 92000000.0,
+      "direct_water_source": "Meta 2025 Environmental Data Index, Henrico water withdrawal, 2024 (reported; withdrawal, not consumption)",
+      "sponsor": "Meta",
       "F": {
-        "score": 0.267,
-        "intermediation": 0.2,
-        "disclosure_deficit": 0.286,
-        "source": "author-coded, rebuttal Table F"
+        "intermediation": 0.0,
+        "disclosure_deficit": 0.5714285714285714,
+        "fields": {
+          "electricity_use": "available (Meta 2025 Environmental Data Index, site table)",
+          "contracted_MW": "not available",
+          "cooling_type": "not available (fact sheet describes efficiency, not type)",
+          "site_PUE": "not available (fleet-wide only)",
+          "site_WUE": "not available (fleet-wide only)",
+          "water_source": "available (Henrico County, Meta fact sheet)",
+          "ownership": "available (Meta, own disclosures)"
+        },
+        "source": "Meta 2025 Environmental Data Index; Meta Henrico Data Center fact sheet (Sept 2026)"
       },
       "O": {
-        "score": 0.327,
-        "contract_risk": 0.2,
-        "completion_risk": 0.45,
-        "source": "author-coded, rebuttal Table O"
+        "contract": 0.0,
+        "counterparty": 0.0,
+        "completion": 0.0,
+        "notes": "owner-occupied and operating; Meta rated AA- by S&P (outlook negative since 30 Oct 2026, Bloomberg)",
+        "source": "Meta fact sheet; Bloomberg 30 Oct 2026"
       }
     },
     {
-      "id": "maricopa",
-      "label": "Maricopa Co., AZ (representative)",
+      "id": "mesa",
+      "label": "Meta, Mesa, Maricopa Co., AZ (operating)",
       "state": "AZ",
       "county_fips": "04013",
-      "lat": 33.42,
-      "lon": -111.67,
-      "location_source": "Mesa (East Valley data-center cluster); representative campus",
-      "mwh": "omega_county_median",
-      "mwh_source": "median energy estimate of reference-set facilities in the county",
-      "sponsor": "Maricopa operator",
+      "lat": 33.34359,
+      "lon": -111.63,
+      "location_source": "Meta Mesa campus, Elliot and Ellsworth roads (IM3 Open Source Data Center Atlas coordinates)",
+      "mwh": 1194545,
+      "mwh_source": "Facility energy estimate (low) from the US Data Center database & emissions estimates, 750,000 sq ft; Meta's FY2024 figures (24,657 MWh, 57 ML) cover commissioning only, as the site went online in 2025",
+      "sponsor": "Meta",
       "F": {
-        "score": 0.41,
-        "intermediation": 0.4,
-        "disclosure_deficit": 0.429,
-        "source": "author-coded, rebuttal Table F"
+        "intermediation": 0.0,
+        "disclosure_deficit": 0.5714285714285714,
+        "fields": {
+          "electricity_use": "available (Meta 2025 Environmental Data Index, site table)",
+          "contracted_MW": "not available",
+          "cooling_type": "not available (fact sheet describes efficiency, not type)",
+          "site_PUE": "not available (fleet-wide only)",
+          "site_WUE": "not available (fleet-wide only)",
+          "water_source": "available (City of Mesa, Meta fact sheet)",
+          "ownership": "available (Meta, own disclosures)"
+        },
+        "source": "Meta 2025 Environmental Data Index; Meta Mesa Data Center fact sheet (Sept 2026)"
       },
       "O": {
-        "score": 0.401,
-        "contract_risk": 0.3,
-        "completion_risk": 0.55,
-        "source": "author-coded, rebuttal Table O"
+        "contract": 0.0,
+        "counterparty": 0.0,
+        "completion": 0.0,
+        "notes": "owner-occupied and operating; Meta rated AA- by S&P (outlook negative since 30 Oct 2026, Bloomberg)",
+        "source": "Meta fact sheet; Bloomberg 30 Oct 2026"
       }
     }
-  ]
+  ],
+  "_doc_F": "F = mean(intermediation, disclosure_deficit). intermediation: 0 = owner-operator is an SEC-reporting company per its own disclosures; 0.5 = an SEC-reporting company is publicly reported as an owner or partner but the ownership structure is not disclosed; 1 = no SEC-reporting owner identified. disclosure_deficit = share of 7 fields (electricity use, contracted MW, cooling type, site PUE, site WUE, water source, ownership) not available from the operator's own disclosures or a government record.",
+  "_doc_O": "O = mean(contract, counterparty, completion). contract: 0 = owner-occupied or disclosed long-term lease; 0.5 = end user reported but no disclosed contract; 1 = end user not disclosed. counterparty: 0 = owner or end user holds an investment-grade issuer rating; 1 = otherwise or unknown. completion: 0 if operating; otherwise mean of three binaries: land-use approval not granted, power supply not secured, host county under a data center moratorium."
 }
