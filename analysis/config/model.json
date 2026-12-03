@@ -1,0 +1,122 @@
+{
+  "_doc": "Model parameters. Every field can be changed to tune the framework for a different site, region or user; see analysis/README.md.",
+  "omega": {
+    "_doc": "Reference set: 'US Data Center database & emissions estimates' Complete List (FracTracker Alliance + IM3 Open Source Data Center Atlas + Oil & Gas Watch), restricted to operating/expanding facilities, de-duplicated on name+county+state, with a positive energy estimate and a resolvable county. Facilities use their own coordinates where they can be matched to the FracTracker/IM3 tables, else the county internal point.",
+    "path": "data/facilities/dc_database_complete_list_2026-06-01.csv",
+    "columns": {
+      "name": "Facility Name",
+      "county": "County",
+      "state": "State"
+    },
+    "types": [
+      "Grid",
+      "BTM"
+    ],
+    "statuses": [
+      "Operating",
+      "Expanding"
+    ],
+    "mwh_column": "Energy Consumption (MWh) Low",
+    "use_facility_coordinates": true
+  },
+  "grid": {
+    "_doc": "unit: 'subrgn' (eGRID subregion) or 'ba' (balancing authority). cooling_source: 'eia860' (reported cooling systems) or 'tower' (all thermal plants assumed tower-cooled; reproduces the original rebuttal numbers).",
+    "unit": "subrgn",
+    "include_hydro": false,
+    "exclude_saline": true,
+    "cooling_source": "eia860"
+  },
+  "hazards": [
+    "CWAV",
+    "ERQK",
+    "HAIL",
+    "HWAV",
+    "HRCN",
+    "ISTM",
+    "IFLD",
+    "LNDS",
+    "LTNG",
+    "SWND",
+    "TRND",
+    "WFIR",
+    "WNTW"
+  ],
+  "water": {
+    "_doc": "W = pct( beta_direct * WUE_j * S_basin + beta_indirect * omega_grid * S_gen ), per MWh. default_wue: LBNL 2024 report, U.S. average site WUE 'just over 0.36 L/kWh through 2023'.",
+    "beta_direct": 1.0,
+    "beta_indirect": 1.0,
+    "default_wue_L_per_kWh": 0.36,
+    "stress_cap": 1.0
+  },
+  "electricity": {
+    "_doc": "E = mean of percentiles of (facility load / grid-unit net generation) and (all reference-set data-center load in the unit / unit net generation).",
+    "subindicators": [
+      "facility_share",
+      "cluster_share"
+    ]
+  },
+  "resource_stress": {
+    "lambda_W": 0.5,
+    "lambda_E": 0.5
+  },
+  "community": {
+    "_doc": "C = mean of cost-allocation rubric (absolute), pct(NRI SOVI score), pct(annual health damages, USD). Health = MWh x EPA benefits-per-kWh (low) for the AVERT region of the serving BA.",
+    "tariff_rubric": {
+      "approved": 0.25,
+      "pending": 0.5,
+      "not_tracked": 1.0
+    },
+    "bpk_estimate": "low",
+    "channels": [
+      "cost_allocation",
+      "vulnerability",
+      "health"
+    ]
+  },
+  "aggregation": {
+    "p": 2.0,
+    "components": [
+      "F",
+      "G",
+      "Rres",
+      "C",
+      "O"
+    ],
+    "weights": {
+      "F": 0.2,
+      "G": 0.2,
+      "Rres": 0.2,
+      "C": 0.2,
+      "O": 0.2
+    }
+  },
+  "flags": [
+    {
+      "name": "host-basin water stress",
+      "indicator": "S_basin",
+      "percentile": 0.8
+    }
+  ],
+  "sensitivity": {
+    "p_values": [
+      1,
+      2,
+      4,
+      8,
+      "inf"
+    ],
+    "dirichlet_draws": 10000,
+    "dirichlet_alpha": 1.0,
+    "seed": 20261202
+  },
+  "portfolio": {
+    "_doc": "Illustrative exposure shares (must sum to 1).",
+    "shares": {
+      "sarpy": 0.3,
+      "tenaska": 0.1,
+      "kearney": 0.05,
+      "loudoun": 0.4,
+      "maricopa": 0.15
+    }
+  }
+}

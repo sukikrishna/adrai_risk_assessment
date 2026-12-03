@@ -1,0 +1,10 @@
+# large public downloads: recreate with analysis/scripts/fetch_data.py
+data/external/
+__pycache__/
+*.pyc
+.DS_Store
+# third-party compilations that are not openly licensed: download per data/facilities/README.md
+data/facilities/dc_database_*
+data/facilities/fractracker_*
+# outputs of data_center_impact_estimator/data.ipynb (derived from the third-party sheet; not redistributed)
+data/geographic_vulnerability/data_center_impact_estimator/data/

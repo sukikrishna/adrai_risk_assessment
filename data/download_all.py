@@ -2,7 +2,7 @@
 Download all open-source datasets for the AI infrastructure risk assessment framework.
 
 Runs each sub-folder's download.py in sequence. All datasets correspond to risk
-variables in the NeurIPS 2026 paper:
+variables in the paper:
 
   R_j = w1*F_j + w2*G_j + w3*R_res_j + w4*C_j + w5*O_j
 

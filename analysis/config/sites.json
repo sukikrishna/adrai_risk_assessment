@@ -1,0 +1,149 @@
+{
+  "_doc": "Per-site inputs. To screen a new site, copy an entry and fill what you know. Anything omitted is estimated from public data (county FIPS -> NRI, grid unit, BA; coordinates -> Aqueduct basin; MW x capacity factor -> MWh; WUE default -> direct water). Every value carries a 'source'.",
+  "sites": [
+    {
+      "id": "sarpy",
+      "label": "Meta, Sarpy Co., NE (operating)",
+      "state": "NE",
+      "county_fips": "31153",
+      "lat": 41.1122,
+      "lon": -96.1416,
+      "location_source": "Campus at NE Hwy 50 & Capehart Rd (Omaha World-Herald; datacentermap.com); point is a listed building location on the campus",
+      "mwh": 1258239,
+      "mwh_source": "Meta 2025 Environmental Data Index, Sarpy data center electricity use, 2024 (reported)",
+      "direct_water_L": 142000000.0,
+      "direct_water_source": "Meta 2025 Environmental Data Index, Sarpy water withdrawal, 2024 (reported; withdrawal, not consumption)",
+      "sponsor": "Meta",
+      "F": {
+        "score": 0.35,
+        "intermediation": 0.0,
+        "disclosure_deficit": 0.571,
+        "source": "author-coded, rebuttal Table F"
+      },
+      "O": {
+        "score": 0.242,
+        "contract_risk": 0.0,
+        "completion_risk": 0.15,
+        "source": "author-coded, rebuttal Table O"
+      },
+      "kappa": {
+        "value": 0.44,
+        "source": "author-coded (7/16)"
+      }
+    },
+    {
+      "id": "tenaska",
+      "label": "Google/Tenaska, SE NE (proposed)",
+      "state": "NE",
+      "county_fips": "31067",
+      "lat": 40.4,
+      "lon": -96.47,
+      "location_source": "Exact parcel not public; eastern Gage County, consistent with reporting on the proposed project and the Gage County moratorium",
+      "mw": 1000,
+      "mw_source": "Flatwater Free Press, 13 Mar 2026: project requires 1,000-3,000 MW (low end used)",
+      "capacity_factor": 0.6,
+      "capacity_factor_source": "facility-sheet low capacity factor",
+      "sponsor": "Google/Tenaska",
+      "F": {
+        "score": 0.911,
+        "intermediation": 0.8,
+        "disclosure_deficit": 0.857,
+        "source": "author-coded, rebuttal Table F"
+      },
+      "O": {
+        "score": 0.8,
+        "contract_risk": "high",
+        "completion_risk": 0.75,
+        "source": "author-coded, rebuttal Table O"
+      },
+      "kappa": {
+        "value": 0.19,
+        "source": "author-coded (3/16)"
+      }
+    },
+    {
+      "id": "kearney",
+      "label": "Kearney, Buffalo Co., NE (proposed)",
+      "state": "NE",
+      "county_fips": "31019",
+      "lat": 40.7,
+      "lon": -99.0,
+      "location_source": "Tech oNE Crossing, outside Kearney city limits (KSNB, 21 Aug 2026); point approximate",
+      "mw": 100,
+      "mw_source": "KSNB, 21 Aug 2026: existing mining site has 100 MW, reused for Phase 1",
+      "capacity_factor": 0.6,
+      "capacity_factor_source": "facility-sheet low capacity factor",
+      "direct_water_L": 13627476,
+      "direct_water_source": "KSNB, 21 Aug 2026: developer projects ~3.6 million gal/yr (closed-loop chilled water)",
+      "sponsor": "SDV/MARA",
+      "F": {
+        "score": 0.684,
+        "source": "author-coded, rebuttal Table 3"
+      },
+      "O": {
+        "score": 0.603,
+        "source": "author-coded, rebuttal Table 3"
+      },
+      "kappa": {
+        "value": 0.31,
+        "source": "author-coded (5/16)"
+      }
+    },
+    {
+      "id": "loudoun",
+      "label": "Loudoun Co., VA (representative)",
+      "state": "VA",
+      "county_fips": "51107",
+      "lat": 39.03,
+      "lon": -77.48,
+      "location_source": "Ashburn ('Data Center Alley'); representative campus",
+      "mwh": "omega_county_median",
+      "mwh_source": "median energy estimate of reference-set facilities in the county",
+      "sponsor": "Loudoun operator",
+      "F": {
+        "score": 0.267,
+        "intermediation": 0.2,
+        "disclosure_deficit": 0.286,
+        "source": "author-coded, rebuttal Table F"
+      },
+      "O": {
+        "score": 0.327,
+        "contract_risk": 0.2,
+        "completion_risk": 0.45,
+        "source": "author-coded, rebuttal Table O"
+      },
+      "kappa": {
+        "value": null,
+        "source": "not defined for a representative (county-median) campus; earlier author-coded values were 0.44 (Loudoun) and 0.67 (Maricopa)"
+      }
+    },
+    {
+      "id": "maricopa",
+      "label": "Maricopa Co., AZ (representative)",
+      "state": "AZ",
+      "county_fips": "04013",
+      "lat": 33.42,
+      "lon": -111.67,
+      "location_source": "Mesa (East Valley data-center cluster); representative campus",
+      "mwh": "omega_county_median",
+      "mwh_source": "median energy estimate of reference-set facilities in the county",
+      "sponsor": "Maricopa operator",
+      "F": {
+        "score": 0.41,
+        "intermediation": 0.4,
+        "disclosure_deficit": 0.429,
+        "source": "author-coded, rebuttal Table F"
+      },
+      "O": {
+        "score": 0.401,
+        "contract_risk": 0.3,
+        "completion_risk": 0.55,
+        "source": "author-coded, rebuttal Table O"
+      },
+      "kappa": {
+        "value": null,
+        "source": "not defined for a representative (county-median) campus; earlier author-coded values were 0.44 (Loudoun) and 0.67 (Maricopa)"
+      }
+    }
+  ]
+}
